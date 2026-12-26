@@ -1,2 +1,0 @@
-Roadster — Rural Crash Intelligence & Driver Co-Pilot (powered by RoadPulse AI v2.2).
-Detects high-fatal blackspots across 443 NH segments & 10,317 Indian highways, enforces 100% IRC safety guardrails, delivers +132.2% more lives saved per ₹25L, and warns drivers aloud in real time with ₹0 new roadside hardware.

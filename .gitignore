@@ -13,9 +13,11 @@ roadster_app/windows/flutter/ephemeral/
 roadster_app/linux/flutter/ephemeral/
 roadster_app/macos/Flutter/ephemeral/
 
-# Hyperframes cache
-brag-output*/composition/.hyperframes/
-brag-output*/composition/node_modules/
+# Hyperframes & Brag outputs
+.agents/skills/brag/
+brag-output/
+brag-output-*/
+skills-lock.json
 
 # OS
 .DS_Store
