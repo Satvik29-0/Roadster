@@ -1,0 +1,22 @@
+# Python & ML
+__pycache__/
+*.pyc
+.venv/
+*.db
+
+# Flutter & Dart
+roadster_app/.dart_tool/
+roadster_app/build/
+roadster_app/.flutter-plugins
+roadster_app/.flutter-plugins-dependencies
+roadster_app/windows/flutter/ephemeral/
+roadster_app/linux/flutter/ephemeral/
+roadster_app/macos/Flutter/ephemeral/
+
+# Hyperframes cache
+brag-output*/composition/.hyperframes/
+brag-output*/composition/node_modules/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,124 @@
+{
+  "nh_accidents": {
+    "columns": [
+      "Sl. No.",
+      "State/UT",
+      "2021",
+      "2022",
+      "2023",
+      "2024 - Number",
+      "2024 - Rank"
+    ],
+    "tamil_nadu": [
+      {
+        "Sl. No.": "23",
+        "State/UT": "Tamil Nadu",
+        "2021": 16869,
+        "2022": 18972,
+        "2023": 20582,
+        "2024 - Number": 20672,
+        "2024 - Rank": 1.0
+      }
+    ],
+    "all_india": [
+      {
+        "Sl. No.": "Total",
+        "State/UT": "Total",
+        "2021": 128825,
+        "2022": 151997,
+        "2023": 150177,
+        "2024 - Number": 150958,
+        "2024 - Rank": NaN
+      }
+    ]
+  },
+  "nh_killed": {
+    "columns": [
+      "Sl. No.",
+      "State/UT",
+      "2021",
+      "2022",
+      "2023",
+      "2024 - Number",
+      "2024 - Rank"
+    ],
+    "tamil_nadu": [
+      {
+        "Sl. No.": "23",
+        "State/UT": "Tamil Nadu",
+        "2021": 5263,
+        "2022": 5978,
+        "2023": 6258,
+        "2024 - Number": 6376,
+        "2024 - Rank": 2.0
+      }
+    ],
+    "all_india": [
+      {
+        "Sl. No.": "Total",
+        "State/UT": "Total",
+        "2021": 56007,
+        "2022": 61038,
+        "2023": 63112,
+        "2024 - Number": 64772,
+        "2024 - Rank": NaN
+      }
+    ]
+  },
+  "severity": {
+    "columns": [
+      "Sl. No.",
+      "State/UT",
+      "2021",
+      "2022",
+      "2023",
+      "2024 - Number",
+      "2024 - Rank"
+    ],
+    "tamil_nadu": [
+      {
+        "Sl. No.": "23",
+        "State/UT": "Tamil Nadu",
+        "2021": 27.6,
+        "2022": 27.9,
+        "2023": 27.3,
+        "2024 - Number": 27.3,
+        "2024 - Rank": 27.0
+      }
+    ],
+    "all_india": []
+  },
+  "accident_types": {
+    "columns": [
+      "Sl. No.",
+      "State/UT",
+      "Fatal Accidents",
+      "Grievous Injury Accidents",
+      "Minor Injury Accidents",
+      "Non-Injury Accidents",
+      "Total Accidents"
+    ],
+    "tamil_nadu": [
+      {
+        "Sl. No.": "23",
+        "State/UT": "Tamil Nadu",
+        "Fatal Accidents": 17640,
+        "Grievous Injury Accidents": 24985,
+        "Minor Injury Accidents": 23675,
+        "Non-Injury Accidents": 1226,
+        "Total Accidents": 67526
+      }
+    ],
+    "all_india": [
+      {
+        "Sl. No.": "Total",
+        "State/UT": "Total",
+        "Fatal Accidents": 164378,
+        "Grievous Injury Accidents": 161225,
+        "Minor Injury Accidents": 133904,
+        "Non-Injury Accidents": 28200,
+        "Total Accidents": 487707
+      }
+    ]
+  }
+}

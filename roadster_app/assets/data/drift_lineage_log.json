@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp_utc": "2026-12-25T18:12:07.107552+00:00",
+    "model_artifact_sha256": "155c434fab9afffb",
+    "reference_data_sha256": "678dd552dc3627b2",
+    "event": "full_drift_audit",
+    "shap_weighted_psi": 3.0139,
+    "adversarial_auc": 0.9979,
+    "gate_decision": "PROMOTE_CHALLENGER"
+  },
+  {
+    "timestamp_utc": "2026-12-25T18:15:19.390362+00:00",
+    "model_artifact_sha256": "155c434fab9afffb",
+    "reference_data_sha256": "678dd552dc3627b2",
+    "event": "cross_corridor_drift_audit",
+    "shap_weighted_psi": 1.9208,
+    "adversarial_auc": 0.9973,
+    "gate_decision": "PROMOTE_CHALLENGER_LEAF_REFIT"
+  }
+]

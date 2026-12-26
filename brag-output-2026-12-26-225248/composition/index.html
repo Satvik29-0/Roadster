@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --cream: #FAF6F0;
+        --charcoal: #141619;
+        --orange: #F58220;
+        --red: #D9381E;
+        --mint-bg: #DFF2E6;
+        --peach-bg: #FDE8D7;
+        --lav-bg: #EAE6F8;
+        --sand-bg: #EFECE6;
+        --border: #E5DDD0;
+        --muted: #5C5852;
+        --font-display: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--charcoal);
+        font-family: var(--font-display);
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+      }
+      .scene {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+      }
+      .dark-bg {
+        background: var(--charcoal);
+        color: #FFFFFF;
+      }
+      .cream-bg {
+        background: var(--cream);
+        color: var(--charcoal);
+      }
+      .pad {
+        width: 100%;
+        height: 100%;
+        padding: 84px 120px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .pill {
+        display: inline-block;
+        padding: 12px 26px;
+        border-radius: 999px;
+        font-size: 24px;
+        font-weight: 800;
+        letter-spacing: 0.03em;
+        text-transform: uppercase;
+        width: fit-content;
+      }
+      .pill-orange { background: var(--orange); color: #141619; }
+      .pill-red { background: var(--red); color: #FFFFFF; }
+      .pill-dark { background: var(--charcoal); color: #FFFFFF; }
+      .h1-xl {
+        font-size: 86px;
+        font-weight: 900;
+        line-height: 1.07;
+        letter-spacing: -0.03em;
+        margin-top: 26px;
+      }
+      .sub-lg {
+        font-size: 32px;
+        line-height: 1.4;
+        color: #D5D2CA;
+        margin-top: 24px;
+        max-width: 1380px;
+      }
+      .prob-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+        margin-top: 44px;
+      }
+      .prob-card {
+        background: #1D2025;
+        border: 2px solid #2F343D;
+        border-radius: 26px;
+        padding: 34px 32px;
+      }
+      .prob-num {
+        font-size: 58px;
+        font-weight: 900;
+        color: var(--orange);
+        margin-bottom: 10px;
+      }
+      .prob-txt {
+        font-size: 24px;
+        color: #EAE7E0;
+        line-height: 1.35;
+      }
+
+      /* Software Demo Split Layout */
+      .demo-layout {
+        width: 100%;
+        height: 100%;
+        padding: 64px 100px;
+        display: grid;
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: 64px;
+        align-items: center;
+      }
+      .demo-copy h2 {
+        font-size: 56px;
+        font-weight: 900;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        margin-top: 22px;
+        margin-bottom: 24px;
+      }
+      .demo-list {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+      .demo-item {
+        background: #FFFFFF;
+        border: 2px solid var(--border);
+        border-radius: 20px;
+        padding: 20px 24px;
+        font-size: 24px;
+        font-weight: 700;
+        color: var(--charcoal);
+      }
+      .demo-item-dark {
+        background: #1A1D23;
+        border: 2px solid #2F3540;
+        border-radius: 20px;
+        padding: 20px 24px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #FFFFFF;
+      }
+      .phone-wrap {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+      }
+      .phone-frame {
+        background: #141619;
+        border-radius: 42px;
+        padding: 14px;
+        box-shadow: 0 32px 90px rgba(0, 0, 0, 0.25);
+        border: 3px solid #2D3139;
+      }
+      .phone-frame img {
+        display: block;
+        height: 860px;
+        width: auto;
+        border-radius: 30px;
+      }
+      .driver-overlay {
+        position: absolute;
+        top: 96px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 500px;
+        background: rgba(217, 56, 30, 0.96);
+        color: #FFFFFF;
+        border-radius: 18px;
+        padding: 16px 22px;
+        font-size: 22px;
+        font-weight: 900;
+        text-align: center;
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+      }
+
+      /* Impact & Next Steps */
+      .impact-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        margin-top: 40px;
+      }
+      .impact-card {
+        border-radius: 28px;
+        padding: 40px 34px;
+        border: 2px solid var(--border);
+      }
+      .impact-num {
+        font-size: 66px;
+        font-weight: 900;
+        color: var(--charcoal);
+        margin-bottom: 10px;
+      }
+      .impact-lbl {
+        font-size: 28px;
+        font-weight: 800;
+        color: var(--charcoal);
+        margin-bottom: 10px;
+      }
+      .impact-desc {
+        font-size: 22px;
+        color: var(--charcoal);
+        line-height: 1.35;
+      }
+      .outro-center {
+        align-items: center;
+        text-align: center;
+      }
+      .outro-logo {
+        width: 144px;
+        height: 144px;
+        border-radius: 32px;
+        margin-bottom: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="120"
+      data-width="1920"
+      data-height="1080"
+    >
+      <audio
+        id="bgm"
+        data-start="0"
+        data-duration="120"
+        data-track-index="1"
+        data-volume="0.28"
+        src="assets/music/bgm.mp3"
+      ></audio>
+
+      <!-- SEGMENT 1A (0 - 10s): Real Road Problem -->
+      <div id="s1a" class="clip scene dark-bg" data-start="0" data-duration="10" data-track-index="0">
+        <div class="pad">
+          <div id="s1a-pill" class="pill pill-orange">The Problem · Real Rural Highway Scenario</div>
+          <h1 id="s1a-h1" class="h1-xl">
+            <span style="color: var(--orange);">70.8%</span> of India's road deaths happen in rural areas.
+          </h1>
+          <p id="s1a-sub" class="sub-lg">
+            On National Highways like NH-544 (Walayar–Coimbatore–Chengapally), drivers cruise at 90–100 km/h into sharp unlit curves and hidden village feeder merges.
+          </p>
+        </div>
+      </div>
+
+      <!-- SEGMENT 1B (10 - 20s): Why Current System Fails -->
+      <div id="s1b" class="clip scene dark-bg" data-start="10" data-duration="10" data-track-index="0">
+        <div class="pad">
+          <div id="s1b-pill" class="pill pill-red">Why Existing Systems React Too Late</div>
+          <h1 id="s1b-h1" class="h1-xl" style="font-size: 72px;">Waiting for deaths before fixing the road.</h1>
+          <div class="prob-grid">
+            <div id="pc1" class="prob-card">
+              <div class="prob-num">5+ Crashes</div>
+              <div class="prob-txt">Authorities wait for 5 severe crashes or 10 deaths over 3 years to declare a blackspot.</div>
+            </div>
+            <div id="pc2" class="prob-card">
+              <div class="prob-num">₹ Crores</div>
+              <div class="prob-txt">District offices lack budget for radar poles and cameras on every kilometer.</div>
+            </div>
+            <div id="pc3" class="prob-card">
+              <div class="prob-num">60 Traps</div>
+              <div class="prob-txt">Unsafe speed breakers on fast NH mainlines launch trucks and bikes into the air.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SEGMENT 2A (20 - 36s): Software Demo - Home Dashboard -->
+      <div id="s2a" class="clip scene cream-bg" data-start="20" data-duration="16" data-track-index="0">
+        <div class="demo-layout">
+          <div class="demo-copy">
+            <div class="pill pill-dark">Software Demo 1/4 · Officer Dashboard</div>
+            <h2>ROADSTER: Zero-Hardware Rural Crash Intelligence</h2>
+            <div class="demo-list">
+              <div id="d2a-1" class="demo-item">443 scored NH segments across 4 Indian states</div>
+              <div id="d2a-2" class="demo-item">242 Critical Locations &amp; 428 Village Feeder Merges</div>
+              <div id="d2a-3" class="demo-item">Live Open-Meteo Weather Alerts &amp; Peak Risk Callout</div>
+            </div>
+          </div>
+          <div class="phone-wrap">
+            <div id="p2a" class="phone-frame">
+              <img src="assets/screens/screen1_home.jpg" alt="Roadster Home Screen" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SEGMENT 2B (36 - 54s): Software Demo - All-India Map -->
+      <div id="s2b" class="clip scene cream-bg" data-start="36" data-duration="18" data-track-index="0">
+        <div class="demo-layout">
+          <div class="demo-copy">
+            <div class="pill pill-dark">Software Demo 2/4 · Multi-State Map</div>
+            <h2>High-Fatal Critical Pins + 10,317 India Highways</h2>
+            <div class="demo-list">
+              <div id="d2b-1" class="demo-item">83 High-Fatal Critical blackspots pinned with death counts</div>
+              <div id="d2b-2" class="demo-item">Covers NH-544 (TN), NH-65 (MH), and NH-19 (JH–WB)</div>
+              <div id="d2b-3" class="demo-item">10,317 PM GatiShakti highway segments filterable by State</div>
+            </div>
+          </div>
+          <div class="phone-wrap">
+            <div id="p2b" class="phone-frame">
+              <img src="assets/screens/screen2_map.jpg" alt="Roadster Map Screen" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SEGMENT 2C (54 - 70s): Software Demo - Risk Analysis & MLOps v2.2 -->
+      <div id="s2c" class="clip scene cream-bg" data-start="54" data-duration="16" data-track-index="0">
+        <div class="demo-layout">
+          <div class="demo-copy">
+            <div class="pill pill-dark">Software Demo 3/4 · AI &amp; MLOps v2.2</div>
+            <h2>Explainable TreeSHAP + 4-Tier MLOps Drift Guard</h2>
+            <div class="demo-list">
+              <div id="d2c-1" class="demo-item">NH19-KM-497.0: 9 Deaths · Risk 97.9/100 (Fatal Floor)</div>
+              <div id="d2c-2" class="demo-item">0.048 ms Weight-Space Monsoon Patch (Zero Retraining)</div>
+              <div id="d2c-3" class="demo-item">AASHTO HSM CURE Plot + LightGBM Refit + SHA-256 Lineage</div>
+            </div>
+          </div>
+          <div class="phone-wrap">
+            <div id="p2c" class="phone-frame">
+              <img src="assets/screens/screen3_analysis.png" alt="Roadster Risk Analysis Screen" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SEGMENT 2D (70 - 90s): Software Demo - Driver Co-Pilot Map & Voice Alerts -->
+      <div id="s2d" class="clip scene dark-bg" data-start="70" data-duration="20" data-track-index="0">
+        <div class="demo-layout">
+          <div class="demo-copy">
+            <div class="pill pill-orange">Software Demo 4/4 · Driver Co-Pilot</div>
+            <h2 style="color: #FFFFFF;">Live Map Geofencing &amp; Spoken Voice Alerts</h2>
+            <div class="demo-list">
+              <div id="d2d-1" class="demo-item-dark">500m red danger halos around every High-Fatal Zone</div>
+              <div id="d2d-2" class="demo-item-dark">Instant OVERSPEEDING alert when exceeding 70–80 km/h limit</div>
+              <div id="d2d-3" class="demo-item-dark">Real-time TTS Voice Alerts warn drivers hands-free</div>
+            </div>
+          </div>
+          <div class="phone-wrap">
+            <div id="p2d" class="phone-frame">
+              <img src="assets/screens/screen4_driver.jpg" alt="Roadster Driver Co-Pilot HUD" />
+            </div>
+            <div id="d2d-banner" class="driver-overlay">
+              OVERSPEEDING + HIGH-FATAL ZONE AHEAD (Voice Alert Active)
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SEGMENT 3A (90 - 106s): Safety Impact -->
+      <div id="s3a" class="clip scene cream-bg" data-start="90" data-duration="16" data-track-index="0">
+        <div class="pad">
+          <div class="pill pill-dark">Verified Safety Impact · RoadPulse AI v2.2</div>
+          <h1 class="h1-xl" style="font-size: 70px;">More than double the lives saved for the same ₹ budget.</h1>
+          <div class="impact-grid">
+            <div id="ic1" class="impact-card" style="background: var(--mint-bg);">
+              <div class="impact-num">96.9%</div>
+              <div class="impact-lbl">Deadly Spots Caught</div>
+              <div class="impact-desc">Tested strictly on unseen future highway years (0.9385 AUC on Corridor B).</div>
+            </div>
+            <div id="ic2" class="impact-card" style="background: var(--lav-bg);">
+              <div class="impact-num">100%</div>
+              <div class="impact-lbl">IRC Guardrail Safe</div>
+              <div class="impact-desc">60 unsafe mainline speed breakers blocked &amp; redirected to 300–200–100m zones.</div>
+            </div>
+            <div id="ic3" class="impact-card" style="background: var(--peach-bg);">
+              <div class="impact-num">+132.2%</div>
+              <div class="impact-lbl">Crashes Prevented</div>
+              <div class="impact-desc">0/1 Knapsack ₹25L optimizer saves 8.5 vs. 3.7 severe crashes over 3 years.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SEGMENT 3B (106 - 120s): What Happens Next & Outro -->
+      <div id="s3b" class="clip scene dark-bg" data-start="106" data-duration="14" data-track-index="0">
+        <div class="pad outro-center">
+          <img id="outro-logo" class="outro-logo" src="assets/roadster_logo.jpg" alt="Roadster Logo" />
+          <div class="pill pill-orange">What Happens Next · Ready to Deploy</div>
+          <h1 id="outro-h1" class="h1-xl" style="font-size: 76px;">ROADSTER</h1>
+          <p id="outro-sub" class="sub-lg" style="text-align: center;">
+            Built for NHAI Project Implementation Units, State PWDs &amp; Drivers.<br />
+            Phase-2 Scale-Up: Live e-DAR feeds, AIS-140 GPS speeds &amp; State SoR Work Orders.<br />
+            Zero New Hardware · Maximum Lives Saved.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      // Seg 1A (0 - 10s)
+      tl.fromTo("#s1a-pill", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4 }, 0.2);
+      tl.fromTo("#s1a-h1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5 }, 0.4);
+      tl.fromTo("#s1a-sub", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.5 }, 1.2);
+
+      // Seg 1B (10 - 20s)
+      tl.fromTo("#s1b-h1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45 }, 10.2);
+      tl.fromTo("#pc1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4 }, 11.0);
+      tl.fromTo("#pc2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4 }, 12.2);
+      tl.fromTo("#pc3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4 }, 13.4);
+
+      // Seg 2A (20 - 36s)
+      tl.fromTo("#p2a", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.5 }, 20.2);
+      tl.fromTo("#d2a-1", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4 }, 21.2);
+      tl.fromTo("#d2a-2", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4 }, 23.0);
+      tl.fromTo("#d2a-3", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4 }, 24.8);
+
+      // Seg 2B (36 - 54s)
+      tl.fromTo("#p2b", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.5 }, 36.2);
+      tl.fromTo("#d2b-1", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4 }, 37.2);
+      tl.fromTo("#d2b-2", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4 }, 39.2);
+      tl.fromTo("#d2b-3", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4 }, 41.2);
+
+      // Seg 2C (54 - 70s)
+      tl.fromTo("#p2c", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.5 }, 54.2);
+      tl.fromTo("#d2c-1", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4 }, 55.2);
+      tl.fromTo("#d2c-2", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4 }, 57.2);
+      tl.fromTo("#d2c-3", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4 }, 59.2);
+
+      // Seg 2D (70 - 90s)
+      tl.fromTo("#p2d", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.5 }, 70.2);
+      tl.fromTo("#d2d-1", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4 }, 71.2);
+      tl.fromTo("#d2d-2", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4 }, 73.2);
+      tl.fromTo("#d2d-3", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.4 }, 75.2);
+      tl.fromTo("#d2d-banner", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.45 }, 77.0);
+
+      // Seg 3A (90 - 106s)
+      tl.fromTo("#ic1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45 }, 90.5);
+      tl.fromTo("#ic2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45 }, 92.0);
+      tl.fromTo("#ic3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45 }, 93.5);
+
+      // Seg 3B (106 - 120s)
+      tl.fromTo("#outro-logo", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.5 }, 106.3);
+      tl.fromTo("#outro-h1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45 }, 106.7);
+      tl.fromTo("#outro-sub", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5 }, 107.4);
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

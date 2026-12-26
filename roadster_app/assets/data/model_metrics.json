@@ -1,0 +1,454 @@
+{
+  "model_version": "v2.2-wsp-first-prize",
+  "dataset": "NHAI Selected Indian Highways (Zenodo 16946653, 4,053 deduplicated crashes)",
+  "data_audit_note": "Removed 4,063 duplicate rows; excluded non-overlapping 2022 (Km 0-741) vs 2023 (Km 0-50) cross-highway pair; applied monitored-year recency indexing and past-only corridor-relative threshold calibration.",
+  "validation_protocol": "Strict 3-way chronological split across both verified multi-year NHAI corridors (Train -> WSP Dev -> Sealed Unseen Future Test)",
+  "comparison": [
+    {
+      "model": "Baseline (Raw Hist Count)",
+      "n_stretches": 279,
+      "pos_rate_pct": 57.0,
+      "roc_auc": 0.8011,
+      "pr_auc": 0.8151,
+      "accuracy_pct": null,
+      "precision_pct": null,
+      "recall_pct": null,
+      "f1_pct": null,
+      "f2_pct": null,
+      "specificity_pct": null,
+      "safety_recall_pct": null,
+      "brier": null,
+      "ndcg_at_20": 0.7333,
+      "top20pct_capture_pct": 41.0,
+      "lift_at_top20pct": 2.05,
+      "confusion_matrix": null
+    },
+    {
+      "model": "LightGBM",
+      "n_stretches": 279,
+      "pos_rate_pct": 57.0,
+      "roc_auc": 0.8302,
+      "pr_auc": 0.8379,
+      "accuracy_pct": 72.8,
+      "precision_pct": 77.5,
+      "recall_pct": 73.6,
+      "f1_pct": 75.5,
+      "f2_pct": 74.3,
+      "specificity_pct": 71.7,
+      "safety_recall_pct": 95.0,
+      "brier": 0.1585,
+      "ndcg_at_20": 0.7903,
+      "top20pct_capture_pct": 49.9,
+      "lift_at_top20pct": 2.5,
+      "confusion_matrix": {
+        "tp": 117,
+        "fp": 34,
+        "fn": 42,
+        "tn": 86
+      }
+    },
+    {
+      "model": "HistGradientBoosting",
+      "n_stretches": 279,
+      "pos_rate_pct": 57.0,
+      "roc_auc": 0.8183,
+      "pr_auc": 0.8134,
+      "accuracy_pct": 74.2,
+      "precision_pct": 78.8,
+      "recall_pct": 74.8,
+      "f1_pct": 76.8,
+      "f2_pct": 75.6,
+      "specificity_pct": 73.3,
+      "safety_recall_pct": 95.6,
+      "brier": 0.1607,
+      "ndcg_at_20": 0.3987,
+      "top20pct_capture_pct": 51.1,
+      "lift_at_top20pct": 2.55,
+      "confusion_matrix": {
+        "tp": 119,
+        "fp": 32,
+        "fn": 40,
+        "tn": 88
+      }
+    },
+    {
+      "model": "ExtraTrees",
+      "n_stretches": 279,
+      "pos_rate_pct": 57.0,
+      "roc_auc": 0.8636,
+      "pr_auc": 0.8832,
+      "accuracy_pct": 78.5,
+      "precision_pct": 82.8,
+      "recall_pct": 78.6,
+      "f1_pct": 80.6,
+      "f2_pct": 79.4,
+      "specificity_pct": 78.3,
+      "safety_recall_pct": 97.5,
+      "brier": 0.1488,
+      "ndcg_at_20": 0.8106,
+      "top20pct_capture_pct": 50.1,
+      "lift_at_top20pct": 2.5,
+      "confusion_matrix": {
+        "tp": 125,
+        "fp": 26,
+        "fn": 34,
+        "tn": 94
+      }
+    },
+    {
+      "model": "LogisticRegression",
+      "n_stretches": 279,
+      "pos_rate_pct": 57.0,
+      "roc_auc": 0.842,
+      "pr_auc": 0.8523,
+      "accuracy_pct": 77.8,
+      "precision_pct": 82.1,
+      "recall_pct": 78.0,
+      "f1_pct": 80.0,
+      "f2_pct": 78.8,
+      "specificity_pct": 77.5,
+      "safety_recall_pct": 95.6,
+      "brier": 0.1549,
+      "ndcg_at_20": 0.8345,
+      "top20pct_capture_pct": 49.5,
+      "lift_at_top20pct": 2.48,
+      "confusion_matrix": {
+        "tp": 124,
+        "fp": 27,
+        "fn": 35,
+        "tn": 93
+      }
+    },
+    {
+      "model": "Neural Head (Before WSP)",
+      "n_stretches": 279,
+      "pos_rate_pct": 57.0,
+      "roc_auc": 0.8731,
+      "pr_auc": 0.8904,
+      "accuracy_pct": 77.8,
+      "precision_pct": 82.1,
+      "recall_pct": 78.0,
+      "f1_pct": 80.0,
+      "f2_pct": 78.8,
+      "specificity_pct": 77.5,
+      "safety_recall_pct": 98.1,
+      "brier": 0.1458,
+      "ndcg_at_20": 0.8162,
+      "top20pct_capture_pct": 50.1,
+      "lift_at_top20pct": 2.5,
+      "confusion_matrix": {
+        "tp": 124,
+        "fp": 27,
+        "fn": 35,
+        "tn": 93
+      }
+    },
+    {
+      "model": "Neural Head (After WSP)",
+      "n_stretches": 279,
+      "pos_rate_pct": 57.0,
+      "roc_auc": 0.8721,
+      "pr_auc": 0.8893,
+      "accuracy_pct": 77.8,
+      "precision_pct": 82.1,
+      "recall_pct": 78.0,
+      "f1_pct": 80.0,
+      "f2_pct": 78.8,
+      "specificity_pct": 77.5,
+      "safety_recall_pct": 97.5,
+      "brier": 0.1464,
+      "ndcg_at_20": 0.837,
+      "top20pct_capture_pct": 50.3,
+      "lift_at_top20pct": 2.51,
+      "confusion_matrix": {
+        "tp": 124,
+        "fp": 27,
+        "fn": 35,
+        "tn": 93
+      }
+    },
+    {
+      "model": "RoadPulse Hybrid + WSP (v2.1)",
+      "n_stretches": 279,
+      "pos_rate_pct": 57.0,
+      "roc_auc": 0.8641,
+      "pr_auc": 0.8801,
+      "accuracy_pct": 78.5,
+      "precision_pct": 82.8,
+      "recall_pct": 78.6,
+      "f1_pct": 80.6,
+      "f2_pct": 79.4,
+      "specificity_pct": 78.3,
+      "safety_recall_pct": 96.9,
+      "brier": 0.1472,
+      "ndcg_at_20": 0.8227,
+      "top20pct_capture_pct": 49.7,
+      "lift_at_top20pct": 2.49,
+      "confusion_matrix": {
+        "tp": 125,
+        "fp": 26,
+        "fn": 34,
+        "tn": 94
+      }
+    }
+  ],
+  "per_corridor_unseen": [
+    {
+      "model": "Ensemble on Corridor_B_400_575",
+      "n_stretches": 176,
+      "pos_rate_pct": 58.0,
+      "roc_auc": 0.9385,
+      "pr_auc": 0.9398,
+      "accuracy_pct": 85.8,
+      "precision_pct": 92.3,
+      "recall_pct": 82.4,
+      "f1_pct": 87.0,
+      "f2_pct": 84.2,
+      "specificity_pct": 90.5,
+      "safety_recall_pct": 96.1,
+      "brier": 0.0984,
+      "ndcg_at_20": 0.8227,
+      "top20pct_capture_pct": 55.0,
+      "lift_at_top20pct": 2.75,
+      "confusion_matrix": {
+        "tp": 84,
+        "fp": 7,
+        "fn": 18,
+        "tn": 67
+      }
+    },
+    {
+      "model": "Ensemble on Corridor_A_150_252",
+      "n_stretches": 103,
+      "pos_rate_pct": 55.3,
+      "roc_auc": 0.6823,
+      "pr_auc": 0.697,
+      "accuracy_pct": 66.0,
+      "precision_pct": 68.3,
+      "recall_pct": 71.9,
+      "f1_pct": 70.1,
+      "f2_pct": 71.2,
+      "specificity_pct": 58.7,
+      "safety_recall_pct": 98.2,
+      "brier": 0.2307,
+      "ndcg_at_20": 0.6386,
+      "top20pct_capture_pct": 37.0,
+      "lift_at_top20pct": 1.85,
+      "confusion_matrix": {
+        "tp": 41,
+        "fp": 19,
+        "fn": 16,
+        "tn": 27
+      }
+    }
+  ],
+  "failure_mode_slice_audit": [
+    {
+      "model": "Night-Dominant Stretches (night_rate >= 45%)",
+      "n_stretches": 115,
+      "pos_rate_pct": 73.0,
+      "roc_auc": 0.7588,
+      "pr_auc": 0.8881,
+      "accuracy_pct": 73.0,
+      "precision_pct": 74.3,
+      "recall_pct": 96.4,
+      "f1_pct": 83.9,
+      "f2_pct": 91.0,
+      "specificity_pct": 9.7,
+      "safety_recall_pct": 97.6,
+      "brier": 0.1693,
+      "ndcg_at_20": 0.8185,
+      "top20pct_capture_pct": 44.8,
+      "lift_at_top20pct": 2.24,
+      "confusion_matrix": {
+        "tp": 81,
+        "fp": 28,
+        "fn": 3,
+        "tn": 3
+      }
+    },
+    {
+      "model": "Day-Dominant Stretches (night_rate < 45%)",
+      "n_stretches": 164,
+      "pos_rate_pct": 45.7,
+      "roc_auc": 0.8969,
+      "pr_auc": 0.8691,
+      "accuracy_pct": 80.5,
+      "precision_pct": 71.3,
+      "recall_pct": 96.0,
+      "f1_pct": 81.8,
+      "f2_pct": 89.8,
+      "specificity_pct": 67.4,
+      "safety_recall_pct": 96.0,
+      "brier": 0.1318,
+      "ndcg_at_20": 0.7876,
+      "top20pct_capture_pct": 55.9,
+      "lift_at_top20pct": 2.8,
+      "confusion_matrix": {
+        "tp": 72,
+        "fp": 29,
+        "fn": 3,
+        "tn": 60
+      }
+    },
+    {
+      "model": "Wet/Bad-Weather Prone (>= 25% bad weather)",
+      "n_stretches": 151,
+      "pos_rate_pct": 65.6,
+      "roc_auc": 0.6857,
+      "pr_auc": 0.797,
+      "accuracy_pct": 66.2,
+      "precision_pct": 66.4,
+      "recall_pct": 98.0,
+      "f1_pct": 79.2,
+      "f2_pct": 89.5,
+      "specificity_pct": 5.8,
+      "safety_recall_pct": 99.0,
+      "brier": 0.2049,
+      "ndcg_at_20": 0.7771,
+      "top20pct_capture_pct": 37.2,
+      "lift_at_top20pct": 1.86,
+      "confusion_matrix": {
+        "tp": 97,
+        "fp": 49,
+        "fn": 2,
+        "tn": 3
+      }
+    },
+    {
+      "model": "Clear-Weather Dominant (< 25% bad weather)",
+      "n_stretches": 128,
+      "pos_rate_pct": 46.9,
+      "roc_auc": 0.9689,
+      "pr_auc": 0.9574,
+      "accuracy_pct": 90.6,
+      "precision_pct": 87.5,
+      "recall_pct": 93.3,
+      "f1_pct": 90.3,
+      "f2_pct": 92.1,
+      "specificity_pct": 88.2,
+      "safety_recall_pct": 93.3,
+      "brier": 0.0792,
+      "ndcg_at_20": 0.7986,
+      "top20pct_capture_pct": 60.2,
+      "lift_at_top20pct": 3.01,
+      "confusion_matrix": {
+        "tp": 56,
+        "fp": 8,
+        "fn": 4,
+        "tn": 60
+      }
+    }
+  ],
+  "selected_ensemble_metrics": {
+    "model": "RoadPulse Hybrid + WSP (v2.1)",
+    "n_stretches": 279,
+    "pos_rate_pct": 57.0,
+    "roc_auc": 0.8641,
+    "pr_auc": 0.8801,
+    "accuracy_pct": 78.5,
+    "precision_pct": 82.8,
+    "recall_pct": 78.6,
+    "f1_pct": 80.6,
+    "f2_pct": 79.4,
+    "specificity_pct": 78.3,
+    "safety_recall_pct": 96.9,
+    "brier": 0.1472,
+    "ndcg_at_20": 0.8227,
+    "top20pct_capture_pct": 49.7,
+    "lift_at_top20pct": 2.49,
+    "confusion_matrix": {
+      "tp": 125,
+      "fp": 26,
+      "fn": 34,
+      "tn": 94
+    }
+  },
+  "weight_space_programming": {
+    "offline_contrast_repair": {
+      "edit_type": "contrast_repair_W1",
+      "accepted": true,
+      "alpha": 0.15,
+      "weights_edited": 12,
+      "total_weights": 336,
+      "dev_auc_before": 0.7957,
+      "dev_auc_after": 0.8291,
+      "dev_pr_before": 0.9612,
+      "dev_pr_after": 0.9641,
+      "latency_ms": 12.26
+    },
+    "top_risk_neurons": [
+      {
+        "neuron_id": 15,
+        "output_write_weight": 0.4028,
+        "top_input_weights": [
+          {
+            "feature": "nbr2_eb_crashes",
+            "weight": 0.357
+          },
+          {
+            "feature": "nbr1_eb_crashes",
+            "weight": 0.2389
+          },
+          {
+            "feature": "recent_vs_avg_ratio",
+            "weight": -0.2268
+          }
+        ]
+      },
+      {
+        "neuron_id": 22,
+        "output_write_weight": 0.3981,
+        "top_input_weights": [
+          {
+            "feature": "recent_vs_avg_ratio",
+            "weight": 0.3131
+          },
+          {
+            "feature": "nbr2_eb_crashes",
+            "weight": -0.2762
+          },
+          {
+            "feature": "fatigue_rate",
+            "weight": -0.2479
+          }
+        ]
+      },
+      {
+        "neuron_id": 0,
+        "output_write_weight": 0.2926,
+        "top_input_weights": [
+          {
+            "feature": "persistence_ratio",
+            "weight": -0.3412
+          },
+          {
+            "feature": "nbr2_eb_crashes",
+            "weight": -0.3128
+          },
+          {
+            "feature": "fatigue_rate",
+            "weight": 0.3073
+          }
+        ]
+      }
+    ],
+    "live_monsoon_patch_demo": {
+      "latency_ms": 0.028,
+      "wet_night_risk_shift": 0.0357,
+      "dry_day_risk_shift": -0.0025
+    }
+  },
+  "top_global_shap_features": {
+    "pct_eb_crashes": 0.6873,
+    "nbr2_eb_crashes": 0.2491,
+    "decayed_sev_per_yr": 0.234,
+    "nbr1_eb_crashes": 0.1975,
+    "eb_crashes_per_yr": 0.147,
+    "recent_vs_avg_ratio": 0.132,
+    "night_rate": 0.1208,
+    "eb_severe_per_yr": 0.1111,
+    "nbr2_eb_severe": 0.109,
+    "bad_weather_rate": 0.1042
+  }
+}

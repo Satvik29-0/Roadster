@@ -1,0 +1,6 @@
+{
+  "segments_audited": 164,
+  "unsafe_proposals_intercepted_and_redirected": 60,
+  "violations_after_guardrail": 0,
+  "irc_guardrail_compliance_pct": 100.0
+}

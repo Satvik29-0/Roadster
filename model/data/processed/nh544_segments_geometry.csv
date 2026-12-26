@@ -1,0 +1,544 @@
+segment_id,nh_no,corridor,km_bin_500m,lat,lon,design_speed_kmh,lanes,max_curve_deg,total_curve_deflection_deg,approach_straightness,rural_feeder_count,rural_feeder_types,lighting_status,is_unlit_or_unverified,corridor_monotony_score,nearest_toll_plaza,nearest_toll_dist_km,helpline_patrol,helpline_ambulance,nearest_police_station,nearest_hospitals,contractor_name,curve_surprise_index,feeder_conflict_index,speed_shock_score
+NH544-KM-000.0,NH-544,Chengapally-Coimbatore-Walayar (TN),0.0,10.835368,76.831653,80,2,8.8,401.8,1.0,14,"residential,tertiary,unclassified",lighting_unverified_osm,1,70.0,Chullimada Hamlet (Pampampallam),4.4,"9497710131 ,  9497710135",9497710133,Walayar Police Station,PMIS Hospital 04912862777,M/s KNR Walayar Tollways Pvt Ltd,100.0,100.0,100.0
+NH544-KM-000.5,NH-544,Chengapally-Coimbatore-Walayar (TN),0.5,10.852781,76.843114,80,2,9.6,78.4,0.41,4,"tertiary,unclassified",lighting_unverified_osm,1,28.8,Chullimada Hamlet (Pampampallam),6.6,"9497710131 ,  9497710135",9497710133,Walayar Police Station,PMIS Hospital 04912862777,M/s KNR Walayar Tollways Pvt Ltd,100.0,100.0,100.0
+NH544-KM-001.0,NH-544,Chengapally-Coimbatore-Walayar (TN),1.0,10.854768,76.847582,80,3,4.8,18.0,0.38,2,tertiary,lighting_unverified_osm,1,26.9,Chullimada Hamlet (Pampampallam),7.1,"9497710131 ,  9497710135",9497710133,Walayar Police Station,PMIS Hospital 04912862777,M/s KNR Walayar Tollways Pvt Ltd,31.6,50.0,39.3
+NH544-KM-001.5,NH-544,Chengapally-Coimbatore-Walayar (TN),1.5,10.85428,76.853049,80,2,8.7,66.6,0.48,4,tertiary,lighting_unverified_osm,1,33.8,Chullimada Hamlet (Pampampallam),7.6,"9497710131 ,  9497710135",9497710133,Walayar Police Station,PMIS Hospital 04912862777,M/s KNR Walayar Tollways Pvt Ltd,91.9,100.0,100.0
+NH544-KM-002.0,NH-544,Chengapally-Coimbatore-Walayar (TN),2.0,10.853781,76.857628,80,2,10.1,44.5,0.49,3,tertiary,lighting_unverified_osm,1,34.0,Chullimada Hamlet (Pampampallam),7.9,"9497710131 ,  9497710135",9497710133,Walayar Police Station,PMIS Hospital 04912862777,M/s KNR Walayar Tollways Pvt Ltd,77.1,75.0,80.1
+NH544-KM-002.5,NH-544,Chengapally-Coimbatore-Walayar (TN),2.5,10.856824,76.863051,80,2,2.2,0.0,0.48,2,tertiary,lighting_unverified_osm,1,33.3,Chullimada Hamlet (Pampampallam),8.6,"9497710131 ,  9497710135",9497710133,Walayar Police Station,PMIS Hospital 04912862777,M/s KNR Walayar Tollways Pvt Ltd,7.9,50.0,25.6
+NH544-KM-003.0,NH-544,Chengapally-Coimbatore-Walayar (TN),3.0,10.858262,76.865497,80,2,2.5,2.5,0.53,2,tertiary,lighting_unverified_osm,1,37.4,Chullimada Hamlet (Pampampallam),8.9,"9497710131 ,  9497710135",9497710133,Walayar Police Station,PMIS Hospital 04912862777,M/s KNR Walayar Tollways Pvt Ltd,11.9,50.0,27.9
+NH544-KM-003.5,NH-544,Chengapally-Coimbatore-Walayar (TN),3.5,10.86153,76.871322,80,2,0.3,0.0,0.67,0,,lighting_unverified_osm,1,72.0,Madukkarai,9.0,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,1.4,0.0,0.7
+NH544-KM-004.0,NH-544,Chengapally-Coimbatore-Walayar (TN),4.0,10.862834,76.873492,80,2,2.6,2.6,0.89,0,,lighting_unverified_osm,1,87.1,Madukkarai,8.7,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,14.9,0.0,7.2
+NH544-KM-004.5,NH-544,Chengapally-Coimbatore-Walayar (TN),4.5,10.865592,76.87876,80,2,1.8,0.0,0.88,0,,lighting_unverified_osm,1,86.5,Madukkarai,8.0,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,8.2,0.0,3.9
+NH544-KM-005.0,NH-544,Chengapally-Coimbatore-Walayar (TN),5.0,10.86794,76.882827,80,2,1.0,0.0,0.9,0,,lighting_unverified_osm,1,87.7,Madukkarai,7.5,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,4.5,0.0,2.2
+NH544-KM-005.5,NH-544,Chengapally-Coimbatore-Walayar (TN),5.5,10.870259,76.887026,80,2,3.9,7.5,0.88,0,,lighting_unverified_osm,1,61.7,Madukkarai,7.0,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,26.5,0.0,12.7
+NH544-KM-006.0,NH-544,Chengapally-Coimbatore-Walayar (TN),6.0,10.871989,76.89071,80,3,9.1,62.1,0.85,0,,lighting_unverified_osm,1,59.6,Madukkarai,6.6,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,100.0,0.0,48.0
+NH544-KM-006.5,NH-544,Chengapally-Coimbatore-Walayar (TN),6.5,10.87165,76.89734,80,3,6.0,23.6,0.69,0,,lighting_unverified_osm,1,48.3,Madukkarai,5.9,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,49.4,0.0,23.7
+NH544-KM-007.0,NH-544,Chengapally-Coimbatore-Walayar (TN),7.0,10.872352,76.901183,80,3,5.4,48.6,0.58,0,,lighting_unverified_osm,1,40.4,Madukkarai,5.5,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,67.9,0.0,32.6
+NH544-KM-007.5,NH-544,Chengapally-Coimbatore-Walayar (TN),7.5,10.87461,76.904445,80,2,6.6,50.3,0.54,0,,lighting_unverified_osm,1,38.0,Madukkarai,5.1,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,72.2,0.0,34.7
+NH544-KM-008.0,NH-544,Chengapally-Coimbatore-Walayar (TN),8.0,10.878466,76.907185,80,3,4.3,4.3,0.6,0,,lighting_unverified_osm,1,41.9,Madukkarai,4.6,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,21.0,0.0,10.1
+NH544-KM-008.5,NH-544,Chengapally-Coimbatore-Walayar (TN),8.5,10.883639,76.910554,80,3,6.2,32.8,0.64,1,tertiary,lighting_unverified_osm,1,44.6,Madukkarai,4.1,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,57.6,25.0,41.0
+NH544-KM-009.0,NH-544,Chengapally-Coimbatore-Walayar (TN),9.0,10.885994,76.913906,80,2,2.8,2.8,0.62,1,tertiary,lighting_unverified_osm,1,68.5,Madukkarai,3.6,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,13.8,25.0,17.8
+NH544-KM-009.5,NH-544,Chengapally-Coimbatore-Walayar (TN),9.5,10.888427,76.918252,80,2,3.5,6.8,0.71,1,tertiary,lighting_unverified_osm,1,49.4,Madukkarai,3.1,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,21.9,25.0,22.1
+NH544-KM-010.0,NH-544,Chengapally-Coimbatore-Walayar (TN),10.0,10.890729,76.921533,80,3,5.2,9.9,0.72,1,tertiary,lighting_unverified_osm,1,50.5,Madukkarai,2.7,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,32.2,25.0,27.6
+NH544-KM-010.5,NH-544,Chengapally-Coimbatore-Walayar (TN),10.5,10.893054,76.9251,80,3,7.7,68.9,0.74,1,tertiary,lighting_unverified_osm,1,52.1,Madukkarai,2.3,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,100.0,25.0,63.5
+NH544-KM-011.0,NH-544,Chengapally-Coimbatore-Walayar (TN),11.0,10.894229,76.930284,80,3,11.2,48.9,0.64,2,tertiary,lighting_unverified_osm,1,44.5,Madukkarai,1.7,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,93.9,50.0,75.5
+NH544-KM-011.5,NH-544,Chengapally-Coimbatore-Walayar (TN),11.5,10.894938,76.934631,80,3,2.5,2.5,0.46,2,tertiary,lighting_unverified_osm,1,32.5,Madukkarai,1.2,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,11.3,50.0,27.6
+NH544-KM-012.0,NH-544,Chengapally-Coimbatore-Walayar (TN),12.0,10.895108,76.938669,40,2,8.0,8.0,0.52,4,"tertiary,unclassified",lighting_unverified_osm,1,36.6,Madukkarai,0.8,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,37.4,100.0,67.4
+NH544-KM-012.5,NH-544,Chengapally-Coimbatore-Walayar (TN),12.5,10.895561,76.946272,70,2,9.4,12.1,0.52,2,"residential,unclassified",lighting_unverified_osm,1,36.1,Madukkarai,0.1,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,45.9,50.0,47.6
+NH544-KM-013.0,NH-544,Chengapally-Coimbatore-Walayar (TN),13.0,10.895768,76.950076,70,2,0.5,0.0,0.56,4,"residential,unclassified",lighting_unverified_osm,1,39.0,Madukkarai,0.5,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,1.8,100.0,43.2
+NH544-KM-013.5,NH-544,Chengapally-Coimbatore-Walayar (TN),13.5,10.896065,76.955548,70,2,0.4,0.0,0.6,1,residential,lighting_unverified_osm,1,67.2,Madukkarai,1.1,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,1.7,25.0,11.4
+NH544-KM-014.0,NH-544,Chengapally-Coimbatore-Walayar (TN),14.0,10.896366,76.961408,70,2,3.6,6.4,0.77,2,"residential,tertiary",lighting_unverified_osm,1,54.1,Madukkarai,1.7,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,22.4,50.0,34.0
+NH544-KM-014.5,NH-544,Chengapally-Coimbatore-Walayar (TN),14.5,10.897396,76.965499,70,2,4.0,25.1,0.9,5,"residential,tertiary,unclassified",lighting_unverified_osm,1,63.1,Madukkarai,2.2,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,47.7,100.0,74.4
+NH544-KM-015.0,NH-544,Chengapally-Coimbatore-Walayar (TN),15.0,10.900519,76.969217,70,2,0.4,0.0,0.82,0,,lighting_unverified_osm,1,82.6,Madukkarai,2.6,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,2.0,0.0,1.0
+NH544-KM-015.5,NH-544,Chengapally-Coimbatore-Walayar (TN),15.5,10.903287,76.971957,70,2,2.0,0.0,0.82,0,,lighting_unverified_osm,1,82.6,Madukkarai,3.0,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,9.1,0.0,4.4
+NH544-KM-016.0,NH-544,Chengapally-Coimbatore-Walayar (TN),16.0,10.907088,76.975668,70,2,0.1,0.0,0.86,2,"residential,tertiary",lighting_unverified_osm,1,59.9,Madukkarai,3.5,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,0.5,50.0,21.3
+NH544-KM-016.5,NH-544,Chengapally-Coimbatore-Walayar (TN),16.5,10.91041,76.978894,70,2,0.7,0.0,0.94,3,"residential,tertiary",lighting_unverified_osm,1,66.0,Madukkarai,4.0,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,3.2,75.0,33.5
+NH544-KM-017.0,NH-544,Chengapally-Coimbatore-Walayar (TN),17.0,10.913939,76.982261,70,2,9.6,18.4,0.94,2,"residential,unclassified",lighting_unverified_osm,1,65.6,Madukkarai,4.5,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,67.4,50.0,60.1
+NH544-KM-017.5,NH-544,Chengapally-Coimbatore-Walayar (TN),17.5,10.917756,76.986007,70,2,1.9,0.0,0.77,10,"residential,tertiary,tertiary_link",lighting_unverified_osm,1,53.8,Madukkarai,5.0,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,8.2,100.0,47.6
+NH544-KM-018.0,NH-544,Chengapally-Coimbatore-Walayar (TN),18.0,10.921119,76.989213,70,2,5.3,5.3,0.73,2,"residential,unclassified",lighting_unverified_osm,1,51.0,Madukkarai,5.5,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,28.2,50.0,37.4
+NH544-KM-018.5,NH-544,Chengapally-Coimbatore-Walayar (TN),18.5,10.923268,76.991318,70,2,1.6,0.0,0.63,1,unclassified,lighting_unverified_osm,1,68.8,Madukkarai,5.8,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,6.4,25.0,13.9
+NH544-KM-019.0,NH-544,Chengapally-Coimbatore-Walayar (TN),19.0,10.927219,76.995128,70,2,0.5,0.0,0.8,1,unclassified,lighting_unverified_osm,1,81.3,Madukkarai,6.4,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,2.2,25.0,11.7
+NH544-KM-019.5,NH-544,Chengapally-Coimbatore-Walayar (TN),19.5,10.931109,76.998903,70,2,1.0,0.0,0.83,1,unclassified,lighting_unverified_osm,1,83.4,Madukkarai,7.0,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,4.6,25.0,12.9
+NH544-KM-020.0,NH-544,Chengapally-Coimbatore-Walayar (TN),20.0,10.934204,77.001952,70,2,1.2,0.0,0.93,3,"tertiary,unclassified",lighting_unverified_osm,1,65.1,Madukkarai,7.5,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,5.6,75.0,35.0
+NH544-KM-020.5,NH-544,Chengapally-Coimbatore-Walayar (TN),20.5,10.937814,77.005466,70,2,3.0,3.0,0.94,2,"track,unclassified",lighting_unverified_osm,1,65.8,Madukkarai,8.0,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,18.0,50.0,31.4
+NH544-KM-021.0,NH-544,Chengapally-Coimbatore-Walayar (TN),21.0,10.940628,77.008123,70,2,1.9,0.0,0.88,0,,lighting_unverified_osm,1,86.9,Madukkarai,8.4,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,8.9,0.0,4.3
+NH544-KM-021.5,NH-544,Chengapally-Coimbatore-Walayar (TN),21.5,10.944074,77.011494,70,2,1.2,0.0,0.86,1,residential,lighting_unverified_osm,1,85.4,Madukkarai,9.0,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,5.4,25.0,13.4
+NH544-KM-022.0,NH-544,Chengapally-Coimbatore-Walayar (TN),22.0,10.947708,77.015026,70,2,3.5,3.5,0.86,4,"residential,tertiary",lighting_unverified_osm,1,60.4,Madukkarai,9.5,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,19.8,100.0,55.5
+NH544-KM-022.5,NH-544,Chengapally-Coimbatore-Walayar (TN),22.5,10.951456,77.018693,70,2,1.0,0.0,0.85,2,residential,lighting_unverified_osm,1,59.7,Madukkarai,10.1,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,4.5,50.0,23.6
+NH544-KM-023.0,NH-544,Chengapally-Coimbatore-Walayar (TN),23.0,10.954211,77.021363,70,2,1.2,0.0,0.87,0,,lighting_unverified_osm,1,86.2,Madukkarai,10.5,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,5.3,0.0,2.5
+NH544-KM-023.5,NH-544,Chengapally-Coimbatore-Walayar (TN),23.5,10.957911,77.024963,70,2,0.9,0.0,0.87,0,,lighting_unverified_osm,1,86.2,Madukkarai,11.1,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,4.3,0.0,2.1
+NH544-KM-024.0,NH-544,Chengapally-Coimbatore-Walayar (TN),24.0,10.96104,77.028002,70,2,0.8,0.0,0.93,2,tertiary,lighting_unverified_osm,1,65.2,Madukkarai,11.6,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,3.9,50.0,23.3
+NH544-KM-024.5,NH-544,Chengapally-Coimbatore-Walayar (TN),24.5,10.963981,77.030857,70,2,1.1,0.0,0.93,1,residential,lighting_unverified_osm,1,90.4,Madukkarai,12.0,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,5.4,25.0,13.4
+NH544-KM-025.0,NH-544,Chengapally-Coimbatore-Walayar (TN),25.0,10.968009,77.034736,70,2,1.5,0.0,0.94,3,"residential,tertiary",lighting_unverified_osm,1,65.5,Madukkarai,12.6,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,7.0,75.0,35.9
+NH544-KM-025.5,NH-544,Chengapally-Coimbatore-Walayar (TN),25.5,10.971164,77.037742,70,2,2.6,2.6,0.92,5,"residential,unclassified",lighting_unverified_osm,1,64.7,Madukkarai,13.1,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,15.1,100.0,52.3
+NH544-KM-026.0,NH-544,Chengapally-Coimbatore-Walayar (TN),26.0,10.97488,77.041231,70,2,0.7,0.0,0.88,2,residential,lighting_unverified_osm,1,61.9,Madukkarai,13.6,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,3.1,50.0,22.8
+NH544-KM-026.5,NH-544,Chengapally-Coimbatore-Walayar (TN),26.5,10.978652,77.044839,70,2,1.1,0.0,0.9,3,"residential,tertiary",lighting_unverified_osm,1,62.7,Madukkarai,14.2,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,4.9,75.0,34.6
+NH544-KM-027.0,NH-544,Chengapally-Coimbatore-Walayar (TN),27.0,10.981846,77.047903,70,2,1.9,0.0,0.9,5,"residential,tertiary",lighting_unverified_osm,1,63.3,Madukkarai,14.7,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,9.0,100.0,48.1
+NH544-KM-027.5,NH-544,Chengapally-Coimbatore-Walayar (TN),27.5,10.985197,77.051111,70,2,0.6,0.0,0.92,3,residential,lighting_unverified_osm,1,64.3,Madukkarai,15.2,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,3.0,75.0,33.4
+NH544-KM-028.0,NH-544,Chengapally-Coimbatore-Walayar (TN),28.0,10.988983,77.054725,70,2,0.1,0.0,0.92,1,residential,lighting_unverified_osm,1,89.4,Madukkarai,15.8,6369258227,"8675363636
+9698868608",,,Md.Yousuf Ali,0.3,25.0,10.7
+NH544-KM-028.5,NH-544,Chengapally-Coimbatore-Walayar (TN),28.5,10.991759,77.057379,70,2,0.5,0.0,0.94,2,"tertiary,unclassified",lighting_unverified_osm,1,65.9,IVRCL Chengapally Tollways Limited (Kaniyur),15.4,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,2.5,50.0,22.4
+NH544-KM-029.0,NH-544,Chengapally-Coimbatore-Walayar (TN),29.0,10.995262,77.06073,70,2,0.6,0.0,0.97,2,residential,lighting_unverified_osm,1,68.1,IVRCL Chengapally Tollways Limited (Kaniyur),14.9,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,2.9,50.0,22.7
+NH544-KM-029.5,NH-544,Chengapally-Coimbatore-Walayar (TN),29.5,10.998994,77.064271,70,2,0.4,0.0,0.97,3,residential,lighting_unverified_osm,1,68.1,IVRCL Chengapally Tollways Limited (Kaniyur),14.3,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,2.1,75.0,32.8
+NH544-KM-030.0,NH-544,Chengapally-Coimbatore-Walayar (TN),30.0,11.002767,77.067744,70,2,4.5,14.1,0.96,6,"residential,unclassified",lighting_unverified_osm,1,67.5,IVRCL Chengapally Tollways Limited (Kaniyur),13.8,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,38.7,100.0,68.3
+NH544-KM-030.5,NH-544,Chengapally-Coimbatore-Walayar (TN),30.5,11.00747,77.070469,70,2,9.2,69.5,0.88,3,residential,lighting_unverified_osm,1,61.3,IVRCL Chengapally Tollways Limited (Kaniyur),13.2,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,100.0,75.0,94.5
+NH544-KM-031.0,NH-544,Chengapally-Coimbatore-Walayar (TN),31.0,11.011611,77.072572,70,2,5.5,16.1,0.68,3,"residential,unclassified",lighting_unverified_osm,1,47.9,IVRCL Chengapally Tollways Limited (Kaniyur),12.7,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,39.4,75.0,56.3
+NH544-KM-031.5,NH-544,Chengapally-Coimbatore-Walayar (TN),31.5,11.016588,77.074453,70,2,4.5,15.5,0.57,3,"tertiary,unclassified",lighting_unverified_osm,1,40.0,IVRCL Chengapally Tollways Limited (Kaniyur),12.1,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,32.1,75.0,51.7
+NH544-KM-032.0,NH-544,Chengapally-Coimbatore-Walayar (TN),32.0,11.02458,77.075457,70,2,0.5,0.0,0.57,1,unclassified,lighting_unverified_osm,1,65.1,IVRCL Chengapally Tollways Limited (Kaniyur),11.4,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,2.0,25.0,11.6
+NH544-KM-032.5,NH-544,Chengapally-Coimbatore-Walayar (TN),32.5,11.031783,77.076325,70,2,0.8,0.0,0.77,1,unclassified,lighting_unverified_osm,1,78.6,IVRCL Chengapally Tollways Limited (Kaniyur),10.8,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,3.5,25.0,12.4
+NH544-KM-033.0,NH-544,Chengapally-Coimbatore-Walayar (TN),33.0,11.039838,77.077356,70,2,0.6,0.0,0.87,1,unclassified,lighting_unverified_osm,1,85.9,IVRCL Chengapally Tollways Limited (Kaniyur),10.2,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,2.9,25.0,12.0
+NH544-KM-033.5,NH-544,Chengapally-Coimbatore-Walayar (TN),33.5,11.045775,77.078161,70,2,0.8,0.0,0.96,3,"track,unclassified",lighting_unverified_osm,1,66.9,IVRCL Chengapally Tollways Limited (Kaniyur),9.7,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,4.0,75.0,34.0
+NH544-KM-034.0,NH-544,Chengapally-Coimbatore-Walayar (TN),34.0,11.051923,77.079632,70,2,5.7,37.5,0.95,1,unclassified,lighting_unverified_osm,1,66.5,IVRCL Chengapally Tollways Limited (Kaniyur),9.2,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,71.9,25.0,48.6
+NH544-KM-034.5,NH-544,Chengapally-Coimbatore-Walayar (TN),34.5,11.054859,77.082166,70,2,1.1,0.0,0.84,1,tertiary,lighting_unverified_osm,1,83.9,IVRCL Chengapally Tollways Limited (Kaniyur),8.8,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,4.8,25.0,13.0
+NH544-KM-035.0,NH-544,Chengapally-Coimbatore-Walayar (TN),35.0,11.059145,77.08703,70,2,3.6,7.3,0.83,2,tertiary,lighting_unverified_osm,1,58.2,IVRCL Chengapally Tollways Limited (Kaniyur),8.1,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,24.5,50.0,35.2
+NH544-KM-035.5,NH-544,Chengapally-Coimbatore-Walayar (TN),35.5,11.06156,77.089701,80,3,5.6,14.6,0.77,0,,lighting_unverified_osm,1,53.8,IVRCL Chengapally Tollways Limited (Kaniyur),7.7,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,40.1,0.0,19.2
+NH544-KM-036.0,NH-544,Chengapally-Coimbatore-Walayar (TN),36.0,11.064104,77.092995,100,3,4.2,11.2,0.77,0,,lighting_unverified_osm,1,53.9,IVRCL Chengapally Tollways Limited (Kaniyur),7.2,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,30.4,0.0,14.6
+NH544-KM-036.5,NH-544,Chengapally-Coimbatore-Walayar (TN),36.5,11.065975,77.096217,100,3,0.0,0.0,0.7,0,,lighting_unverified_osm,1,74.0,IVRCL Chengapally Tollways Limited (Kaniyur),6.8,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,0.0,0.0,0.0
+NH544-KM-037.0,NH-544,Chengapally-Coimbatore-Walayar (TN),37.0,11.068372,77.100476,100,3,2.5,2.5,0.78,0,,lighting_unverified_osm,1,79.7,IVRCL Chengapally Tollways Limited (Kaniyur),6.3,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,13.8,0.0,6.6
+NH544-KM-037.5,NH-544,Chengapally-Coimbatore-Walayar (TN),37.5,11.071688,77.105558,100,3,0.4,0.0,0.85,0,,lighting_unverified_osm,1,84.5,IVRCL Chengapally Tollways Limited (Kaniyur),5.6,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,2.0,0.0,1.0
+NH544-KM-038.0,NH-544,Chengapally-Coimbatore-Walayar (TN),38.0,11.073904,77.109049,100,3,0.0,0.0,0.93,0,,lighting_unverified_osm,1,90.4,IVRCL Chengapally Tollways Limited (Kaniyur),5.2,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,0.0,0.0,0.0
+NH544-KM-038.5,NH-544,Chengapally-Coimbatore-Walayar (TN),38.5,11.076226,77.112672,100,3,1.1,0.0,0.93,0,,lighting_unverified_osm,1,90.4,IVRCL Chengapally Tollways Limited (Kaniyur),4.7,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,5.3,0.0,2.5
+NH544-KM-039.0,NH-544,Chengapally-Coimbatore-Walayar (TN),39.0,11.079851,77.118359,100,3,1.4,0.0,0.97,1,tertiary,lighting_unverified_osm,1,92.6,IVRCL Chengapally Tollways Limited (Kaniyur),4.0,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,6.5,25.0,13.9
+NH544-KM-039.5,NH-544,Chengapally-Coimbatore-Walayar (TN),39.5,11.081551,77.121059,100,3,0.9,0.0,0.95,1,tertiary,lighting_unverified_osm,1,91.2,IVRCL Chengapally Tollways Limited (Kaniyur),3.6,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,4.2,25.0,12.7
+NH544-KM-040.0,NH-544,Chengapally-Coimbatore-Walayar (TN),40.0,11.083276,77.123774,100,3,3.2,3.2,0.93,1,tertiary,lighting_unverified_osm,1,64.8,IVRCL Chengapally Tollways Limited (Kaniyur),3.3,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,19.0,25.0,20.6
+NH544-KM-040.5,NH-544,Chengapally-Coimbatore-Walayar (TN),40.5,11.086838,77.128996,100,3,4.0,4.0,0.88,1,tertiary,lighting_unverified_osm,1,61.5,IVRCL Chengapally Tollways Limited (Kaniyur),2.6,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,23.2,25.0,22.8
+NH544-KM-041.0,NH-544,Chengapally-Coimbatore-Walayar (TN),41.0,11.088114,77.131008,100,3,4.1,7.4,0.82,2,tertiary,lighting_unverified_osm,1,57.3,IVRCL Chengapally Tollways Limited (Kaniyur),2.3,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,26.6,50.0,36.4
+NH544-KM-041.5,NH-544,Chengapally-Coimbatore-Walayar (TN),41.5,11.090457,77.13695,100,3,5.6,11.1,0.75,2,tertiary,lighting_unverified_osm,1,52.3,IVRCL Chengapally Tollways Limited (Kaniyur),1.6,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,35.6,50.0,41.6
+NH544-KM-042.0,NH-544,Chengapally-Coimbatore-Walayar (TN),42.0,11.091405,77.139712,100,3,5.0,9.8,0.69,2,tertiary,lighting_unverified_osm,1,48.6,IVRCL Chengapally Tollways Limited (Kaniyur),1.3,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,31.0,50.0,39.0
+NH544-KM-042.5,NH-544,Chengapally-Coimbatore-Walayar (TN),42.5,11.09307,77.145355,100,3,1.5,0.0,0.67,2,tertiary,lighting_unverified_osm,1,47.1,IVRCL Chengapally Tollways Limited (Kaniyur),0.7,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,6.0,50.0,24.5
+NH544-KM-043.0,NH-544,Chengapally-Coimbatore-Walayar (TN),43.0,11.094688,77.150399,100,3,8.8,16.0,0.73,5,"residential,tertiary,unclassified",lighting_unverified_osm,1,51.3,IVRCL Chengapally Tollways Limited (Kaniyur),0.1,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,54.1,100.0,78.8
+NH544-KM-043.5,NH-544,Chengapally-Coimbatore-Walayar (TN),43.5,11.096774,77.154669,100,3,8.4,23.6,0.66,2,tertiary,lighting_unverified_osm,1,46.3,IVRCL Chengapally Tollways Limited (Kaniyur),0.4,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,57.9,50.0,54.6
+NH544-KM-044.0,NH-544,Chengapally-Coimbatore-Walayar (TN),44.0,11.097971,77.157333,100,3,5.7,24.4,0.59,2,tertiary,lighting_unverified_osm,1,41.1,IVRCL Chengapally Tollways Limited (Kaniyur),0.7,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,45.7,50.0,47.5
+NH544-KM-044.5,NH-544,Chengapally-Coimbatore-Walayar (TN),44.5,11.100426,77.163011,100,3,4.4,8.5,0.49,2,tertiary,lighting_unverified_osm,1,34.5,IVRCL Chengapally Tollways Limited (Kaniyur),1.4,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,23.9,50.0,34.9
+NH544-KM-045.0,NH-544,Chengapally-Coimbatore-Walayar (TN),45.0,11.101876,77.166803,100,3,7.2,23.7,0.59,2,tertiary,lighting_unverified_osm,1,41.3,IVRCL Chengapally Tollways Limited (Kaniyur),1.9,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,51.0,50.0,50.6
+NH544-KM-045.5,NH-544,Chengapally-Coimbatore-Walayar (TN),45.5,11.104014,77.170834,100,3,5.8,22.0,0.62,3,"tertiary,tertiary_link",lighting_unverified_osm,1,43.1,IVRCL Chengapally Tollways Limited (Kaniyur),2.3,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,44.8,75.0,59.7
+NH544-KM-046.0,NH-544,Chengapally-Coimbatore-Walayar (TN),46.0,11.106,77.174692,100,3,6.5,25.2,0.61,3,"tertiary,tertiary_link",lighting_unverified_osm,1,42.9,IVRCL Chengapally Tollways Limited (Kaniyur),2.8,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,50.3,75.0,63.2
+NH544-KM-046.5,NH-544,Chengapally-Coimbatore-Walayar (TN),46.5,11.108773,77.178511,100,3,7.1,24.3,0.57,2,tertiary,lighting_unverified_osm,1,39.7,IVRCL Chengapally Tollways Limited (Kaniyur),3.3,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,50.4,50.0,50.2
+NH544-KM-047.0,NH-544,Chengapally-Coimbatore-Walayar (TN),47.0,11.113081,77.181642,100,3,6.1,41.7,0.57,1,tertiary,lighting_unverified_osm,1,39.9,IVRCL Chengapally Tollways Limited (Kaniyur),3.9,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,63.5,25.0,44.2
+NH544-KM-047.5,NH-544,Chengapally-Coimbatore-Walayar (TN),47.5,11.117083,77.184904,100,3,5.4,13.1,0.56,1,tertiary,lighting_unverified_osm,1,39.5,IVRCL Chengapally Tollways Limited (Kaniyur),4.4,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,33.1,25.0,28.0
+NH544-KM-048.0,NH-544,Chengapally-Coimbatore-Walayar (TN),48.0,11.119451,77.188119,100,3,0.6,0.0,0.59,1,tertiary,lighting_unverified_osm,1,66.1,IVRCL Chengapally Tollways Limited (Kaniyur),4.8,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,2.2,25.0,11.7
+NH544-KM-048.5,NH-544,Chengapally-Coimbatore-Walayar (TN),48.5,11.122322,77.191896,100,3,4.3,8.0,0.73,1,tertiary,lighting_unverified_osm,1,51.2,IVRCL Chengapally Tollways Limited (Kaniyur),5.4,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,26.7,25.0,24.7
+NH544-KM-049.0,NH-544,Chengapally-Coimbatore-Walayar (TN),49.0,11.125214,77.195735,100,3,7.9,30.6,0.77,1,tertiary,lighting_unverified_osm,1,54.0,IVRCL Chengapally Tollways Limited (Kaniyur),5.9,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,67.2,25.0,46.1
+NH544-KM-049.5,NH-544,Chengapally-Coimbatore-Walayar (TN),49.5,11.129521,77.198192,100,3,10.8,84.6,0.72,1,tertiary,lighting_unverified_osm,1,50.2,IVRCL Chengapally Tollways Limited (Kaniyur),6.4,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,100.0,25.0,63.5
+NH544-KM-050.0,NH-544,Chengapally-Coimbatore-Walayar (TN),50.0,11.133799,77.200341,100,3,3.8,7.6,0.49,0,,lighting_unverified_osm,1,34.2,IVRCL Chengapally Tollways Limited (Kaniyur),6.8,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,20.8,0.0,10.0
+NH544-KM-050.5,NH-544,Chengapally-Coimbatore-Walayar (TN),50.5,11.138436,77.203399,100,3,5.9,46.9,0.5,0,,lighting_unverified_osm,1,35.0,IVRCL Chengapally Tollways Limited (Kaniyur),7.4,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,64.7,0.0,31.1
+NH544-KM-051.0,NH-544,Chengapally-Coimbatore-Walayar (TN),51.0,11.144028,77.205337,100,3,7.8,63.9,0.54,0,,lighting_unverified_osm,1,38.0,IVRCL Chengapally Tollways Limited (Kaniyur),8.0,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,89.9,0.0,43.2
+NH544-KM-051.5,NH-544,Chengapally-Coimbatore-Walayar (TN),51.5,11.148369,77.207901,100,3,4.4,14.2,0.61,0,,lighting_unverified_osm,1,42.7,IVRCL Chengapally Tollways Limited (Kaniyur),8.5,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,31.2,0.0,15.0
+NH544-KM-052.0,NH-544,Chengapally-Coimbatore-Walayar (TN),52.0,11.153333,77.211249,100,3,8.9,40.3,0.6,0,,lighting_unverified_osm,1,41.9,IVRCL Chengapally Tollways Limited (Kaniyur),9.2,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,74.1,0.0,35.6
+NH544-KM-052.5,NH-544,Chengapally-Coimbatore-Walayar (TN),52.5,11.155297,77.214221,100,3,2.9,2.9,0.53,0,,lighting_unverified_osm,1,62.2,IVRCL Chengapally Tollways Limited (Kaniyur),9.6,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,13.7,0.0,6.6
+NH544-KM-053.0,NH-544,Chengapally-Coimbatore-Walayar (TN),53.0,11.157556,77.218436,100,3,4.0,19.7,0.64,0,,lighting_unverified_osm,1,44.9,IVRCL Chengapally Tollways Limited (Kaniyur),10.1,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,35.7,0.0,17.1
+NH544-KM-053.5,NH-544,Chengapally-Coimbatore-Walayar (TN),53.5,11.160042,77.222823,100,3,7.0,32.7,0.65,0,,lighting_unverified_osm,1,45.5,IVRCL Chengapally Tollways Limited (Kaniyur),10.6,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,61.4,0.0,29.5
+NH544-KM-054.0,NH-544,Chengapally-Coimbatore-Walayar (TN),54.0,11.1631,77.226221,100,3,5.7,15.4,0.69,0,,lighting_unverified_osm,1,48.3,IVRCL Chengapally Tollways Limited (Kaniyur),11.1,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,39.4,0.0,18.9
+NH544-KM-054.5,NH-544,Chengapally-Coimbatore-Walayar (TN),54.5,11.166216,77.229697,100,3,5.3,27.5,0.63,0,,lighting_unverified_osm,1,44.1,IVRCL Chengapally Tollways Limited (Kaniyur),11.6,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,48.5,0.0,23.3
+NH544-KM-055.0,NH-544,Chengapally-Coimbatore-Walayar (TN),55.0,11.169284,77.232782,100,3,6.0,23.2,0.6,0,,lighting_unverified_osm,1,42.0,IVRCL Chengapally Tollways Limited (Kaniyur),12.1,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,46.2,0.0,22.2
+NH544-KM-055.5,NH-544,Chengapally-Coimbatore-Walayar (TN),55.5,11.172343,77.235953,100,3,3.9,13.5,0.62,0,,lighting_unverified_osm,1,43.6,IVRCL Chengapally Tollways Limited (Kaniyur),12.6,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,29.0,0.0,13.9
+NH544-KM-056.0,NH-544,Chengapally-Coimbatore-Walayar (TN),56.0,11.175717,77.240176,100,3,9.0,42.2,0.66,0,,lighting_unverified_osm,1,46.3,IVRCL Chengapally Tollways Limited (Kaniyur),13.2,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,79.4,0.0,38.1
+NH544-KM-056.5,NH-544,Chengapally-Coimbatore-Walayar (TN),56.5,11.176506,77.244029,100,3,6.9,16.2,0.58,0,,lighting_unverified_osm,1,40.6,IVRCL Chengapally Tollways Limited (Kaniyur),13.6,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,42.4,0.0,20.4
+NH544-KM-057.0,NH-544,Chengapally-Coimbatore-Walayar (TN),57.0,11.176495,77.250135,100,3,4.6,9.7,0.56,0,,lighting_unverified_osm,1,39.1,IVRCL Chengapally Tollways Limited (Kaniyur),14.1,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,26.9,0.0,12.9
+NH544-KM-057.5,NH-544,Chengapally-Coimbatore-Walayar (TN),57.5,11.176107,77.254843,100,3,3.0,8.5,0.54,0,,lighting_unverified_osm,1,63.0,IVRCL Chengapally Tollways Limited (Kaniyur),14.4,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,19.3,0.0,9.3
+NH544-KM-058.0,NH-544,Chengapally-Coimbatore-Walayar (TN),58.0,11.175458,77.261053,100,3,7.8,37.7,0.68,0,,lighting_unverified_osm,1,47.4,IVRCL Chengapally Tollways Limited (Kaniyur),14.9,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,70.9,0.0,34.0
+NH544-KM-058.5,NH-544,Chengapally-Coimbatore-Walayar (TN),58.5,11.173287,77.267785,100,3,10.1,57.0,0.66,0,,lighting_unverified_osm,1,46.0,IVRCL Chengapally Tollways Limited (Kaniyur),15.4,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,98.8,0.0,47.4
+NH544-KM-059.0,NH-544,Chengapally-Coimbatore-Walayar (TN),59.0,11.173297,77.271224,100,3,0.6,0.0,0.54,1,residential,lighting_unverified_osm,1,62.5,IVRCL Chengapally Tollways Limited (Kaniyur),15.7,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,2.3,25.0,11.7
+NH544-KM-059.5,NH-544,Chengapally-Coimbatore-Walayar (TN),59.5,11.174629,77.277105,100,3,0.3,0.0,0.59,0,,lighting_unverified_osm,1,66.1,IVRCL Chengapally Tollways Limited (Kaniyur),16.3,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,1.1,0.0,0.5
+NH544-KM-060.0,NH-544,Chengapally-Coimbatore-Walayar (TN),60.0,11.176379,77.282452,100,3,12.2,105.0,0.76,0,,lighting_unverified_osm,1,52.9,IVRCL Chengapally Tollways Limited (Kaniyur),16.9,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,100.0,0.0,48.0
+NH544-KM-060.5,NH-544,Chengapally-Coimbatore-Walayar (TN),60.5,11.180437,77.284396,100,3,7.6,20.4,0.71,1,unclassified,lighting_unverified_osm,1,49.6,IVRCL Chengapally Tollways Limited (Kaniyur),17.3,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,53.1,25.0,38.6
+NH544-KM-061.0,NH-544,Chengapally-Coimbatore-Walayar (TN),61.0,11.186753,77.286233,100,3,13.1,53.2,0.55,1,tertiary,lighting_unverified_osm,1,38.8,IVRCL Chengapally Tollways Limited (Kaniyur),17.9,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,100.0,25.0,63.5
+NH544-KM-061.5,NH-544,Chengapally-Coimbatore-Walayar (TN),61.5,11.19052,77.289472,100,3,7.6,64.6,0.27,1,tertiary,lighting_unverified_osm,1,18.8,IVRCL Chengapally Tollways Limited (Kaniyur),18.4,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,73.6,25.0,49.5
+NH544-KM-062.0,NH-544,Chengapally-Coimbatore-Walayar (TN),62.0,11.19386,77.292669,100,3,10.1,44.4,0.37,0,,lighting_unverified_osm,1,26.1,IVRCL Chengapally Tollways Limited (Kaniyur),18.9,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,71.2,0.0,34.2
+NH544-KM-062.5,NH-544,Chengapally-Coimbatore-Walayar (TN),62.5,11.195977,77.296034,100,3,1.1,0.0,0.32,0,,lighting_unverified_osm,1,47.2,IVRCL Chengapally Tollways Limited (Kaniyur),19.4,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,3.6,0.0,1.7
+NH544-KM-063.0,NH-544,Chengapally-Coimbatore-Walayar (TN),63.0,11.197937,77.300764,100,3,6.8,26.0,0.58,0,,lighting_unverified_osm,1,40.8,IVRCL Chengapally Tollways Limited (Kaniyur),19.9,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,51.4,0.0,24.7
+NH544-KM-063.5,NH-544,Chengapally-Coimbatore-Walayar (TN),63.5,11.198672,77.305243,100,3,5.0,21.1,0.6,0,,lighting_unverified_osm,1,42.0,IVRCL Chengapally Tollways Limited (Kaniyur),20.4,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,40.2,0.0,19.3
+NH544-KM-064.0,NH-544,Chengapally-Coimbatore-Walayar (TN),64.0,11.198438,77.311382,100,3,8.3,16.2,0.71,0,,lighting_unverified_osm,1,50.0,IVRCL Chengapally Tollways Limited (Kaniyur),20.9,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,51.9,0.0,24.9
+NH544-KM-064.5,NH-544,Chengapally-Coimbatore-Walayar (TN),64.5,11.199141,77.317681,100,3,1.7,0.0,0.55,0,,lighting_unverified_osm,1,63.8,IVRCL Chengapally Tollways Limited (Kaniyur),21.5,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,6.6,0.0,3.2
+NH544-KM-065.0,NH-544,Chengapally-Coimbatore-Walayar (TN),65.0,11.199854,77.320439,100,3,4.9,9.0,0.67,0,,lighting_unverified_osm,1,46.6,IVRCL Chengapally Tollways Limited (Kaniyur),21.8,"9585825174, 9488503179","9789755051
+2) 9629969651
+3) 9042666084, 9567745724
+7904979388
+8754780171",Karumathampatti Police Station,Prema Hospital 9944559000Ranjan Hospital 9626211174,IVRCL Chengapalli Tollways Ltd,29.4,0.0,14.1
+NH544-KM-065.5,NH-544,Chengapally-Coimbatore-Walayar (TN),65.5,11.200915,77.324247,100,3,2.2,0.0,0.67,0,,lighting_unverified_osm,1,71.7,Vijayamangalam Toll Plaza,21.9,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,8.8,0.0,4.2
+NH544-KM-066.0,NH-544,Chengapally-Coimbatore-Walayar (TN),66.0,11.202285,77.329059,100,3,3.0,5.8,0.8,0,,lighting_unverified_osm,1,81.2,Vijayamangalam Toll Plaza,21.3,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,19.5,0.0,9.4
+NH544-KM-066.5,NH-544,Chengapally-Coimbatore-Walayar (TN),66.5,11.203508,77.334454,100,3,4.0,9.7,0.78,0,,lighting_unverified_osm,1,54.3,Vijayamangalam Toll Plaza,20.7,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,28.1,0.0,13.5
+NH544-KM-067.0,NH-544,Chengapally-Coimbatore-Walayar (TN),67.0,11.204861,77.33988,100,3,12.2,53.5,0.8,0,,lighting_unverified_osm,1,55.7,Vijayamangalam Toll Plaza,20.1,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,100.0,0.0,48.0
+NH544-KM-067.5,NH-544,Chengapally-Coimbatore-Walayar (TN),67.5,11.207871,77.342285,100,3,10.5,35.5,0.57,0,,lighting_unverified_osm,1,40.0,Vijayamangalam Toll Plaza,19.8,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,74.3,0.0,35.7
+NH544-KM-068.0,NH-544,Chengapally-Coimbatore-Walayar (TN),68.0,11.212926,77.344198,100,3,8.1,61.2,0.41,0,,lighting_unverified_osm,1,28.4,Vijayamangalam Toll Plaza,19.5,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,80.4,0.0,38.6
+NH544-KM-068.5,NH-544,Chengapally-Coimbatore-Walayar (TN),68.5,11.215811,77.347777,100,3,6.6,40.9,0.32,0,,lighting_unverified_osm,1,22.1,Vijayamangalam Toll Plaza,19.0,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,54.0,0.0,25.9
+NH544-KM-069.0,NH-544,Chengapally-Coimbatore-Walayar (TN),69.0,11.216464,77.352525,100,3,3.7,21.0,0.44,0,,lighting_unverified_osm,1,30.9,Vijayamangalam Toll Plaza,18.5,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,31.8,0.0,15.3
+NH544-KM-069.5,NH-544,Chengapally-Coimbatore-Walayar (TN),69.5,11.215206,77.359367,100,3,4.5,14.6,0.59,0,,lighting_unverified_osm,1,41.4,Vijayamangalam Toll Plaza,17.8,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,31.8,0.0,15.3
+NH544-KM-070.0,NH-544,Chengapally-Coimbatore-Walayar (TN),70.0,11.209402,77.368877,100,3,8.6,43.9,0.67,0,,lighting_unverified_osm,1,47.0,Vijayamangalam Toll Plaza,16.9,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,80.0,0.0,38.4
+NH544-KM-070.5,NH-544,Chengapally-Coimbatore-Walayar (TN),70.5,11.207037,77.374253,100,3,5.4,8.9,0.63,1,tertiary,lighting_unverified_osm,1,43.8,Vijayamangalam Toll Plaza,16.4,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,30.2,25.0,26.5
+NH544-KM-071.0,NH-544,Chengapally-Coimbatore-Walayar (TN),71.0,11.206652,77.382413,100,3,2.5,0.0,0.59,1,tertiary,lighting_unverified_osm,1,66.3,Vijayamangalam Toll Plaza,15.6,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,9.6,25.0,15.6
+NH544-KM-071.5,NH-544,Chengapally-Coimbatore-Walayar (TN),71.5,11.206178,77.386462,100,3,4.4,19.8,0.63,1,tertiary,lighting_unverified_osm,1,44.4,Vijayamangalam Toll Plaza,15.2,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,37.3,25.0,30.3
+NH544-KM-072.0,NH-544,Chengapally-Coimbatore-Walayar (TN),72.0,11.204783,77.391781,100,3,4.3,8.0,0.73,1,tertiary,lighting_unverified_osm,1,51.0,Vijayamangalam Toll Plaza,14.7,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,26.6,25.0,24.6
+NH544-KM-072.5,NH-544,Chengapally-Coimbatore-Walayar (TN),72.5,11.201341,77.40002,100,3,1.0,0.0,0.75,1,tertiary,lighting_unverified_osm,1,77.6,Vijayamangalam Toll Plaza,14.0,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,4.3,25.0,12.8
+NH544-KM-073.0,NH-544,Chengapally-Coimbatore-Walayar (TN),73.0,11.199373,77.40585,100,3,8.6,39.5,0.78,1,tertiary,lighting_unverified_osm,1,54.9,Vijayamangalam Toll Plaza,13.4,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,80.7,25.0,53.3
+NH544-KM-073.5,NH-544,Chengapally-Coimbatore-Walayar (TN),73.5,11.198908,77.410988,100,2,1.2,0.0,0.69,3,"tertiary,unclassified",lighting_unverified_osm,1,48.4,Vijayamangalam Toll Plaza,12.9,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,4.9,75.0,34.6
+NH544-KM-074.0,NH-544,Chengapally-Coimbatore-Walayar (TN),74.0,11.198652,77.417816,100,2,5.2,30.7,0.76,4,"tertiary,unclassified",lighting_unverified_osm,1,53.2,Vijayamangalam Toll Plaza,12.3,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,55.6,100.0,79.8
+NH544-KM-074.5,NH-544,Chengapally-Coimbatore-Walayar (TN),74.5,11.199963,77.421472,100,3,2.8,5.4,0.67,1,tertiary,lighting_unverified_osm,1,71.7,Vijayamangalam Toll Plaza,11.9,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,17.1,25.0,19.6
+NH544-KM-075.0,NH-544,Chengapally-Coimbatore-Walayar (TN),75.0,11.202151,77.425263,100,2,3.8,3.8,0.79,2,tertiary,lighting_unverified_osm,1,55.6,Vijayamangalam Toll Plaza,11.4,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,21.1,50.0,33.2
+NH544-KM-075.5,NH-544,Chengapally-Coimbatore-Walayar (TN),75.5,11.205571,77.429789,100,2,2.8,5.5,0.74,2,tertiary,lighting_unverified_osm,1,51.5,Vijayamangalam Toll Plaza,10.8,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,17.6,50.0,31.2
+NH544-KM-076.0,NH-544,Chengapally-Coimbatore-Walayar (TN),76.0,11.207348,77.433164,100,2,3.2,8.7,0.79,1,unclassified,lighting_unverified_osm,1,55.3,Vijayamangalam Toll Plaza,10.4,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,23.4,25.0,22.9
+NH544-KM-076.5,NH-544,Chengapally-Coimbatore-Walayar (TN),76.5,11.208861,77.437396,100,2,5.0,38.4,0.78,2,"tertiary,unclassified",lighting_unverified_osm,1,54.8,Vijayamangalam Toll Plaza,9.9,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,63.6,50.0,57.9
+NH544-KM-077.0,NH-544,Chengapally-Coimbatore-Walayar (TN),77.0,11.211865,77.441283,100,2,1.5,0.0,0.76,0,,lighting_unverified_osm,1,78.0,Vijayamangalam Toll Plaza,9.3,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,6.3,0.0,3.0
+NH544-KM-077.5,NH-544,Chengapally-Coimbatore-Walayar (TN),77.5,11.215006,77.444704,100,2,1.5,0.0,0.79,2,"tertiary,unclassified",lighting_unverified_osm,1,55.0,Vijayamangalam Toll Plaza,8.9,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,6.5,50.0,24.8
+NH544-KM-078.0,NH-544,Chengapally-Coimbatore-Walayar (TN),78.0,11.217624,77.448295,100,2,4.9,35.5,0.82,1,tertiary,lighting_unverified_osm,1,57.7,Vijayamangalam Toll Plaza,8.4,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,61.7,25.0,43.2
+NH544-KM-078.5,NH-544,Chengapally-Coimbatore-Walayar (TN),78.5,11.218947,77.452928,100,2,4.8,36.5,0.82,2,"tertiary,unclassified",lighting_unverified_osm,1,57.7,Vijayamangalam Toll Plaza,7.9,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,62.0,50.0,57.0
+NH544-KM-079.0,NH-544,Chengapally-Coimbatore-Walayar (TN),79.0,11.221515,77.457352,100,2,5.3,30.8,0.75,0,,lighting_unverified_osm,1,52.6,Vijayamangalam Toll Plaza,7.3,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,55.5,0.0,26.6
+NH544-KM-079.5,NH-544,Chengapally-Coimbatore-Walayar (TN),79.5,11.224217,77.460547,100,2,3.9,23.9,0.67,2,tertiary,lighting_unverified_osm,1,46.7,Vijayamangalam Toll Plaza,6.9,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,40.4,50.0,44.4
+NH544-KM-080.0,NH-544,Chengapally-Coimbatore-Walayar (TN),80.0,11.226028,77.464744,100,2,4.3,26.3,0.69,1,tertiary,lighting_unverified_osm,1,48.3,Vijayamangalam Toll Plaza,6.4,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,45.1,25.0,34.4
+NH544-KM-080.5,NH-544,Chengapally-Coimbatore-Walayar (TN),80.5,11.228737,77.468552,100,2,6.0,28.3,0.7,2,tertiary,lighting_unverified_osm,1,48.9,Vijayamangalam Toll Plaza,5.9,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,54.3,50.0,52.5
+NH544-KM-081.0,NH-544,Chengapally-Coimbatore-Walayar (TN),81.0,11.230892,77.471589,100,2,3.8,28.6,0.68,4,tertiary,lighting_unverified_osm,1,47.8,Vijayamangalam Toll Plaza,5.5,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,45.3,100.0,72.8
+NH544-KM-081.5,NH-544,Chengapally-Coimbatore-Walayar (TN),81.5,11.23187,77.474659,100,2,1.3,0.0,0.68,1,tertiary,lighting_unverified_osm,1,72.9,Vijayamangalam Toll Plaza,5.1,7339395195,"04294 -243400
+8148799187",Perundurai Police Station,1)Government Hospital Rs Road Perundurai.(2)R.P Hospitals NH47 Vijayamangalam Tamil Nadu .(3)Vijayamangalm Government Hospital Vijayamangalam Tamil Nadu,M/s Kumarapalayam Toll Ways Limited,5.2,25.0,13.3

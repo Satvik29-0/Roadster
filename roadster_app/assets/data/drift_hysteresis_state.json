@@ -1,0 +1,14 @@
+{
+  "consecutive_breaches": 2,
+  "required_consecutive": 2,
+  "history": [
+    {
+      "ts": "2026-12-25T18:12:06.809371+00:00",
+      "breached": true
+    },
+    {
+      "ts": "2026-12-25T18:15:18.978515+00:00",
+      "breached": true
+    }
+  ]
+}

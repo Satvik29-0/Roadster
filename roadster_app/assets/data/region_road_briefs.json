@@ -1,0 +1,159 @@
+{
+  "regions": [
+    {
+      "region_id": "TN-WEST-COIMBATORE-TIRUPPUR",
+      "region_name": "Tamil Nadu - Coimbatore & Tiruppur Highway Belt",
+      "state": "Tamil Nadu",
+      "morth_2024_context": {
+        "state_nh_accidents_2024": 20672,
+        "state_nh_accidents_india_rank": 1.0,
+        "state_nh_killed_2024": 6376,
+        "state_nh_killed_india_rank": 2.0,
+        "context_note": "Tamil Nadu ranked #1 in India for NH crashes (20672) and #2 for NH fatalities (6376) in MoRTH 2024."
+      },
+      "region_brief_text": "Western Tamil Nadu's Coimbatore-Tiruppur NH corridor connects dense rural villages and industrial hubs onto high-speed 4-lane National Highways. Across 82.0 km monitored, RoadPulse aligns low-cost IRC fixes with NHAI Circular 12.25/2022 & 12.33/2023 sanction ceilings and zero-hardware FASTag speed checks.",
+      "roads": [
+        {
+          "road_name": "NH-544",
+          "corridor_title": "Chengapally-Coimbatore-Walayar (TN)",
+          "headline": "NH-544 (Chengapally-Coimbatore-Walayar (TN)): 52 CRITICAL (10 PD Direct, 42 RO Rs.10L-25L) & 43 HIGH across 82.0 km.",
+          "brief_text": "RoadPulse audited 164 physical 500m stretches on NH-544 (avg risk 51.1/100; peak NH544-KM-024.0 at 72.0/100; 66 proactive e-DAR Pre-Blackspot warnings). Primary drivers: pct_eb_crashes; nbr1_eb_crashes. 100% IRC compliant (zero mainline speed breakers) with NHAI Circular 12.25/2022 & 12.33/2023 sanction routing and 6 zero-hardware FASTag zones.",
+          "stats": {
+            "total_segments_500m": 164,
+            "corridor_km": 82.0,
+            "critical_count": 52,
+            "high_count": 43,
+            "critical_pd_direct_sanction": 10,
+            "critical_ro_10l_to_25l": 42,
+            "proactive_pre_blackspot_warnings": 66,
+            "avg_risk_score": 51.1,
+            "peak_segment_id": "NH544-KM-024.0",
+            "peak_risk_score": 72.0,
+            "total_rural_feeders": 228
+          },
+          "top_root_causes": [
+            "pct_eb_crashes",
+            "nbr1_eb_crashes",
+            "decayed_sev_per_yr"
+          ],
+          "priority_irc_interventions": [
+            "Solar Cat-Eye Road Studs + Solar High-Mast Junction Lighting (IRC:35-2015 & IRC:SP:84)",
+            "W-Beam Metal Crash Barrier + Hazard Marker Posts (IRC:119-2015)",
+            "Rural Feeder 300m-200m-100m Transition + Side-Road Speed Table (IRC:SP:84 & IRC:99-2018)"
+          ],
+          "active_wsp_patches": [],
+          "sub_regions": [
+            {
+              "sub_region_name": "Kaniyur - Chengapally Industrial Belt (Coimbatore-Tiruppur)",
+              "road_name": "NH-544",
+              "segments_monitored": 74,
+              "corridor_km": 37.0,
+              "critical_stretches": 29,
+              "high_stretches": 17,
+              "rural_feeders_detected": 75,
+              "night_crash_share_pct": 37.8,
+              "peak_blackspot_id": "NH544-KM-046.0",
+              "peak_risk_score": 72.0,
+              "dominant_causes": [
+                "pct_eb_crashes",
+                "High share of night crashes (19:00-06:00)"
+              ],
+              "top5_action_cost_lakhs": 66.0,
+              "top5_expected_severe_prevented_3yr": 10.7,
+              "top5_prevention_range_3yr": {
+                "low": 8.56,
+                "expected": 10.7,
+                "high": 12.84
+              },
+              "nearest_toll_plaza": "IVRCL Chengapally Tollways Limited (Kaniyur)",
+              "helpline_patrol": "9585825174, 9488503179",
+              "helpline_ambulance": "9789755051\r\n2) 9629969651\r\n3) 9042666084, 9567745724\r\n7904979388\r\n8754780171",
+              "brief_text": "Kaniyur - Chengapally Industrial Belt (Coimbatore-Tiruppur) spans 74 monitored 500m stretches (37.0 km) on NH-544, with 29 CRITICAL and 17 HIGH stretches and 75 rural feeder merges. Peak danger: NH544-KM-046.0 (Risk 72.0/100, 37.8% night crashes). Top 5 IRC packages cost Rs.66.0L and prevent 10.7 severe crashes over 3 yrs (range 8.56-12.84)."
+            },
+            {
+              "sub_region_name": "Madukkarai - Coimbatore Bypass Belt (Urban-Rural Fringe)",
+              "road_name": "NH-544",
+              "segments_monitored": 37,
+              "corridor_km": 18.5,
+              "critical_stretches": 15,
+              "high_stretches": 20,
+              "rural_feeders_detected": 83,
+              "night_crash_share_pct": 33.9,
+              "peak_blackspot_id": "NH544-KM-024.0",
+              "peak_risk_score": 72.0,
+              "dominant_causes": [
+                "pct_eb_crashes",
+                "nbr1_eb_crashes"
+              ],
+              "top5_action_cost_lakhs": 73.5,
+              "top5_expected_severe_prevented_3yr": 16.4,
+              "top5_prevention_range_3yr": {
+                "low": 13.12,
+                "expected": 16.4,
+                "high": 19.68
+              },
+              "nearest_toll_plaza": "Madukkarai",
+              "helpline_patrol": "6369258227",
+              "helpline_ambulance": "8675363636\r\n9698868608",
+              "brief_text": "Madukkarai - Coimbatore Bypass Belt (Urban-Rural Fringe) spans 37 monitored 500m stretches (18.5 km) on NH-544, with 15 CRITICAL and 20 HIGH stretches and 83 rural feeder merges. Peak danger: NH544-KM-024.0 (Risk 72.0/100, 33.9% night crashes). Top 5 IRC packages cost Rs.73.5L and prevent 16.4 severe crashes over 3 yrs (range 13.12-19.68)."
+            },
+            {
+              "sub_region_name": "Walayar - Pampampallam Border Belt (KL-TN Gateway)",
+              "road_name": "NH-544",
+              "segments_monitored": 20,
+              "corridor_km": 10.0,
+              "critical_stretches": 4,
+              "high_stretches": 4,
+              "rural_feeders_detected": 34,
+              "night_crash_share_pct": 48.3,
+              "peak_blackspot_id": "NH544-KM-005.5",
+              "peak_risk_score": 72.0,
+              "dominant_causes": [
+                "pct_eb_crashes",
+                "High share of night crashes (19:00-06:00)"
+              ],
+              "top5_action_cost_lakhs": 66.0,
+              "top5_expected_severe_prevented_3yr": 9.5,
+              "top5_prevention_range_3yr": {
+                "low": 7.6,
+                "expected": 9.5,
+                "high": 11.4
+              },
+              "nearest_toll_plaza": "Madukkarai",
+              "helpline_patrol": "6369258227",
+              "helpline_ambulance": "8675363636\r\n9698868608",
+              "brief_text": "Walayar - Pampampallam Border Belt (KL-TN Gateway) spans 20 monitored 500m stretches (10.0 km) on NH-544, with 4 CRITICAL and 4 HIGH stretches and 34 rural feeder merges. Peak danger: NH544-KM-005.5 (Risk 72.0/100, 48.3% night crashes). Top 5 IRC packages cost Rs.66.0L and prevent 9.5 severe crashes over 3 yrs (range 7.6-11.4)."
+            },
+            {
+              "sub_region_name": "Coimbatore - Tiruppur NH-544 Belt",
+              "road_name": "NH-544",
+              "segments_monitored": 33,
+              "corridor_km": 16.5,
+              "critical_stretches": 4,
+              "high_stretches": 2,
+              "rural_feeders_detected": 36,
+              "night_crash_share_pct": 31.3,
+              "peak_blackspot_id": "NH544-KM-080.5",
+              "peak_risk_score": 72.0,
+              "dominant_causes": [
+                "Chronic multi-year crash persistence (Empirical Bayes)",
+                "decayed_sev_per_yr"
+              ],
+              "top5_action_cost_lakhs": 69.0,
+              "top5_expected_severe_prevented_3yr": 5.5,
+              "top5_prevention_range_3yr": {
+                "low": 4.4,
+                "expected": 5.5,
+                "high": 6.6
+              },
+              "nearest_toll_plaza": "Vijayamangalam Toll Plaza",
+              "helpline_patrol": "7339395195",
+              "helpline_ambulance": "04294 -243400\r\n8148799187",
+              "brief_text": "Coimbatore - Tiruppur NH-544 Belt spans 33 monitored 500m stretches (16.5 km) on NH-544, with 4 CRITICAL and 2 HIGH stretches and 36 rural feeder merges. Peak danger: NH544-KM-080.5 (Risk 72.0/100, 31.3% night crashes). Top 5 IRC packages cost Rs.69.0L and prevent 5.5 severe crashes over 3 yrs (range 4.4-6.6)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

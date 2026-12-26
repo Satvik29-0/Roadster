@@ -1,0 +1,69 @@
+{
+  "budget_25L": {
+    "budget_lakhs": 25.0,
+    "roadpulse_knapsack": {
+      "stretches_treated": 2,
+      "budget_spent_lakhs": 25.0,
+      "expected_severe_prevented_3yr": 7.59,
+      "cost_per_severe_prevented_lakhs": 3.29,
+      "top_selected_segments": [
+        "NH544-KM-024.5",
+        "NH544-KM-047.5"
+      ]
+    },
+    "naive_crash_count_baseline": {
+      "stretches_treated": 2,
+      "budget_spent_lakhs": 24.0,
+      "expected_severe_prevented_3yr": 3.16,
+      "cost_per_severe_prevented_lakhs": 7.59
+    },
+    "improvement_over_naive_pct": 140.2
+  },
+  "budget_50L": {
+    "budget_lakhs": 50.0,
+    "roadpulse_knapsack": {
+      "stretches_treated": 4,
+      "budget_spent_lakhs": 50.0,
+      "expected_severe_prevented_3yr": 14.36,
+      "cost_per_severe_prevented_lakhs": 3.48,
+      "top_selected_segments": [
+        "NH544-KM-041.5",
+        "NH544-KM-041.0",
+        "NH544-KM-047.5",
+        "NH544-KM-036.0"
+      ]
+    },
+    "naive_crash_count_baseline": {
+      "stretches_treated": 4,
+      "budget_spent_lakhs": 48.0,
+      "expected_severe_prevented_3yr": 6.94,
+      "cost_per_severe_prevented_lakhs": 6.91
+    },
+    "improvement_over_naive_pct": 106.9
+  },
+  "budget_100L": {
+    "budget_lakhs": 100.0,
+    "roadpulse_knapsack": {
+      "stretches_treated": 7,
+      "budget_spent_lakhs": 100.0,
+      "expected_severe_prevented_3yr": 27.99,
+      "cost_per_severe_prevented_lakhs": 3.57,
+      "top_selected_segments": [
+        "NH544-KM-024.0",
+        "NH544-KM-024.5",
+        "NH544-KM-041.5",
+        "NH544-KM-041.0",
+        "NH544-KM-047.5",
+        "NH544-KM-018.5",
+        "NH544-KM-038.5"
+      ]
+    },
+    "naive_crash_count_baseline": {
+      "stretches_treated": 8,
+      "budget_spent_lakhs": 96.0,
+      "expected_severe_prevented_3yr": 15.74,
+      "cost_per_severe_prevented_lakhs": 6.1
+    },
+    "improvement_over_naive_pct": 77.8
+  }
+}
