@@ -1,8 +1,10 @@
 <div align="center">
 
+# ROADSTER: Rural Crash Intelligence & Driver Co-Pilot
+
 <img src="./assets/roadster_banner.jpg" alt="ROADSTER Hero Banner — Rural Crash Intelligence & Driver Co-Pilot" width="100%" />
 
-# ROADSTER: Rural Crash Intelligence & Driver Co-Pilot
+<br/>
 
 **Diagnose the Curve. Optimize the Rupee. Warn the Driver.**
 
