@@ -2,11 +2,6 @@
 
 <img src="./assets/roadster_banner.jpg" alt="ROADSTER Hero Banner — Rural Crash Intelligence & Driver Co-Pilot" width="100%" />
 
-<br/>
-<br/>
-
-<img src="./assets/roadster_logo.jpg" alt="ROADSTER Logo" width="110" />
-
 # ROADSTER: Rural Crash Intelligence & Driver Co-Pilot
 
 **Diagnose the Curve. Optimize the Rupee. Warn the Driver.**
